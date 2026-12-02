@@ -1,18 +1,11 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "total": 35,
   "new": 0,
-  "unchanged": 31,
-  "revised": 1,
-  "failed": 3,
-  "revisions": [
-    {
-      "series": "hud_fmr_ca_detail",
-      "name": "Fair Market Rents \u2014 California detail",
-      "agency": "HUD",
-      "diffs": 88
-    }
-  ],
+  "unchanged": 27,
+  "revised": 0,
+  "failed": 8,
+  "revisions": [],
   "results": [
     {
       "series_id": "bls_laus_LASST060000000000003",
@@ -138,7 +131,7 @@
       "series_id": "bea_pinc_06",
       "series_name": "Personal income \u2014 California",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
       "is_new": false
     },
@@ -146,7 +139,7 @@
       "series_id": "bea_sgdp_36",
       "series_name": "State GDP \u2014 New York",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
       "is_new": false
     },
@@ -170,7 +163,7 @@
       "series_id": "bea_pinc_48",
       "series_name": "Personal income \u2014 Texas",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
       "is_new": false
     },
@@ -178,7 +171,7 @@
       "series_id": "bea_sgdp_17",
       "series_name": "State GDP \u2014 Illinois",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
       "is_new": false
     },
@@ -186,7 +179,7 @@
       "series_id": "bea_pinc_17",
       "series_name": "Personal income \u2014 Illinois",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
       "is_new": false
     },
@@ -290,8 +283,8 @@
       "series_id": "hud_fmr_ca_detail",
       "series_name": "Fair Market Rents \u2014 California detail",
       "agency": "HUD",
-      "status": "REVISED",
-      "diff_count": 88,
+      "status": "unchanged",
+      "diff_count": 0,
       "is_new": false
     }
   ]
