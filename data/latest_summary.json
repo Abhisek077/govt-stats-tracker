@@ -2,17 +2,10 @@
   "date": "2026-12-12",
   "total": 35,
   "new": 0,
-  "unchanged": 33,
-  "revised": 1,
+  "unchanged": 34,
+  "revised": 0,
   "failed": 1,
-  "revisions": [
-    {
-      "series": "epa_tri_ca_2022",
-      "name": "TRI toxic releases \u2014 CA 2022",
-      "agency": "EPA",
-      "diffs": 15
-    }
-  ],
+  "revisions": [],
   "results": [
     {
       "series_id": "bls_laus_LASST060000000000003",
@@ -274,8 +267,8 @@
       "series_id": "epa_tri_ca_2022",
       "series_name": "TRI toxic releases \u2014 CA 2022",
       "agency": "EPA",
-      "status": "REVISED",
-      "diff_count": 15,
+      "status": "unchanged",
+      "diff_count": 0,
       "is_new": false
     },
     {
