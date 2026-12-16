@@ -2,10 +2,17 @@
   "date": "2026-12-16",
   "total": 35,
   "new": 0,
-  "unchanged": 30,
-  "revised": 0,
-  "failed": 5,
-  "revisions": [],
+  "unchanged": 26,
+  "revised": 1,
+  "failed": 8,
+  "revisions": [
+    {
+      "series": "cdc_overdose_provisional",
+      "name": "Provisional drug overdose deaths",
+      "agency": "CDC",
+      "diffs": 33696
+    }
+  ],
   "results": [
     {
       "series_id": "bls_laus_LASST060000000000003",
@@ -131,7 +138,7 @@
       "series_id": "bea_pinc_06",
       "series_name": "Personal income \u2014 California",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
       "is_new": false
     },
@@ -147,7 +154,7 @@
       "series_id": "bea_pinc_36",
       "series_name": "Personal income \u2014 New York",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
       "is_new": false
     },
@@ -171,7 +178,7 @@
       "series_id": "bea_sgdp_17",
       "series_name": "State GDP \u2014 Illinois",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
       "is_new": false
     },
@@ -235,8 +242,8 @@
       "series_id": "cdc_overdose_provisional",
       "series_name": "Provisional drug overdose deaths",
       "agency": "CDC",
-      "status": "unchanged",
-      "diff_count": 0,
+      "status": "REVISED",
+      "diff_count": 33696,
       "is_new": false
     },
     {
