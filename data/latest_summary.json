@@ -1,16 +1,70 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "total": 35,
   "new": 0,
-  "unchanged": 30,
-  "revised": 1,
-  "failed": 4,
+  "unchanged": 24,
+  "revised": 10,
+  "failed": 1,
   "revisions": [
     {
-      "series": "cdc_weekly_flu_pneumonia",
-      "name": "Weekly flu/pneumonia/COVID deaths by state",
-      "agency": "CDC",
-      "diffs": 17712
+      "series": "bls_laus_LASST060000000000003",
+      "name": "State unemployment \u2014 LASST060000000000003",
+      "agency": "BLS",
+      "diffs": 58
+    },
+    {
+      "series": "bls_laus_LASST360000000000003",
+      "name": "State unemployment \u2014 LASST360000000000003",
+      "agency": "BLS",
+      "diffs": 61
+    },
+    {
+      "series": "bls_laus_LASST480000000000003",
+      "name": "State unemployment \u2014 LASST480000000000003",
+      "agency": "BLS",
+      "diffs": 58
+    },
+    {
+      "series": "bls_laus_LASST170000000000003",
+      "name": "State unemployment \u2014 LASST170000000000003",
+      "agency": "BLS",
+      "diffs": 65
+    },
+    {
+      "series": "bls_laus_LASST120000000000003",
+      "name": "State unemployment \u2014 LASST120000000000003",
+      "agency": "BLS",
+      "diffs": 68
+    },
+    {
+      "series": "bls_ces_SMS06000000000000001",
+      "name": "State payroll \u2014 SMS06000000000000001",
+      "agency": "BLS",
+      "diffs": 67
+    },
+    {
+      "series": "bls_ces_SMS36000000000000001",
+      "name": "State payroll \u2014 SMS36000000000000001",
+      "agency": "BLS",
+      "diffs": 68
+    },
+    {
+      "series": "bls_ces_SMS48000000000000001",
+      "name": "State payroll \u2014 SMS48000000000000001",
+      "agency": "BLS",
+      "diffs": 68
+    },
+    {
+      "series": "bls_ces_SMS17000000000000001",
+      "name": "State payroll \u2014 SMS17000000000000001",
+      "agency": "BLS",
+      "diffs": 68
+    },
+    {
+      "series": "bls_ces_SMS12000000000000001",
+      "name": "State payroll \u2014 SMS12000000000000001",
+      "agency": "BLS",
+      "diffs": 68
     }
   ],
   "results": [
@@ -18,80 +72,80 @@
       "series_id": "bls_laus_LASST060000000000003",
       "series_name": "State unemployment \u2014 LASST060000000000003",
       "agency": "BLS",
-      "status": "unchanged",
-      "diff_count": 0,
+      "status": "REVISED",
+      "diff_count": 58,
       "is_new": false
     },
     {
       "series_id": "bls_laus_LASST360000000000003",
       "series_name": "State unemployment \u2014 LASST360000000000003",
       "agency": "BLS",
-      "status": "unchanged",
-      "diff_count": 0,
+      "status": "REVISED",
+      "diff_count": 61,
       "is_new": false
     },
     {
       "series_id": "bls_laus_LASST480000000000003",
       "series_name": "State unemployment \u2014 LASST480000000000003",
       "agency": "BLS",
-      "status": "unchanged",
-      "diff_count": 0,
+      "status": "REVISED",
+      "diff_count": 58,
       "is_new": false
     },
     {
       "series_id": "bls_laus_LASST170000000000003",
       "series_name": "State unemployment \u2014 LASST170000000000003",
       "agency": "BLS",
-      "status": "unchanged",
-      "diff_count": 0,
+      "status": "REVISED",
+      "diff_count": 65,
       "is_new": false
     },
     {
       "series_id": "bls_laus_LASST120000000000003",
       "series_name": "State unemployment \u2014 LASST120000000000003",
       "agency": "BLS",
-      "status": "unchanged",
-      "diff_count": 0,
+      "status": "REVISED",
+      "diff_count": 68,
       "is_new": false
     },
     {
       "series_id": "bls_ces_SMS06000000000000001",
       "series_name": "State payroll \u2014 SMS06000000000000001",
       "agency": "BLS",
-      "status": "unchanged",
-      "diff_count": 0,
+      "status": "REVISED",
+      "diff_count": 67,
       "is_new": false
     },
     {
       "series_id": "bls_ces_SMS36000000000000001",
       "series_name": "State payroll \u2014 SMS36000000000000001",
       "agency": "BLS",
-      "status": "unchanged",
-      "diff_count": 0,
+      "status": "REVISED",
+      "diff_count": 68,
       "is_new": false
     },
     {
       "series_id": "bls_ces_SMS48000000000000001",
       "series_name": "State payroll \u2014 SMS48000000000000001",
       "agency": "BLS",
-      "status": "unchanged",
-      "diff_count": 0,
+      "status": "REVISED",
+      "diff_count": 68,
       "is_new": false
     },
     {
       "series_id": "bls_ces_SMS17000000000000001",
       "series_name": "State payroll \u2014 SMS17000000000000001",
       "agency": "BLS",
-      "status": "unchanged",
-      "diff_count": 0,
+      "status": "REVISED",
+      "diff_count": 68,
       "is_new": false
     },
     {
       "series_id": "bls_ces_SMS12000000000000001",
       "series_name": "State payroll \u2014 SMS12000000000000001",
       "agency": "BLS",
-      "status": "unchanged",
-      "diff_count": 0,
+      "status": "REVISED",
+      "diff_count": 68,
       "is_new": false
     },
     {
@@ -162,7 +216,7 @@
       "series_id": "bea_sgdp_48",
       "series_name": "State GDP \u2014 Texas",
       "agency": "BEA",
-      "status": "fetch_failed",
+      "status": "unchanged",
       "diff_count": 0,
       "is_new": false
     },
@@ -194,7 +248,7 @@
       "series_id": "bea_sgdp_12",
       "series_name": "State GDP \u2014 Florida",
       "agency": "BEA",
-      "status": "fetch_failed",
+      "status": "unchanged",
       "diff_count": 0,
       "is_new": false
     },
@@ -202,7 +256,7 @@
       "series_id": "bea_pinc_12",
       "series_name": "Personal income \u2014 Florida",
       "agency": "BEA",
-      "status": "fetch_failed",
+      "status": "unchanged",
       "diff_count": 0,
       "is_new": false
     },
@@ -250,8 +304,8 @@
       "series_id": "cdc_weekly_flu_pneumonia",
       "series_name": "Weekly flu/pneumonia/COVID deaths by state",
       "agency": "CDC",
-      "status": "REVISED",
-      "diff_count": 17712,
+      "status": "unchanged",
+      "diff_count": 0,
       "is_new": false
     },
     {

@@ -190,3 +190,13 @@ date,series_id,series_name,agency,diff_count,sample_diff
 2026-12-12,epa_tri_ca_2022,TRI toxic releases — CA 2022,EPA,15,[3].asgn_public_contact: CHRISTIAN GONZALEZ → CAROLYN RUCH; [3].asgn_public_contact_email: CHRISTIAN.GONZALEZ@FENNERPPD.COM → CAROLYN.RUCH@FENNERPPD.COM; [3].asgn_public_phone: 3232322147 → 7176648314
 2026-12-16,cdc_overdose_provisional,Provisional drug overdose deaths,CDC,33696,"[0].data_value: 51285 → 166; [0].indicator: Number of Deaths → Natural & semi-synthetic opioids, incl. methadone (T40.2, T40.3); [0].percent_pending_investigation: 0.025348542 → 0.165548488"
 2026-12-18,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,17712,[0].data_as_of: 2026-12-10T00:00:00.000 → 2026-12-17T00:00:00.000; [1].data_as_of: 2026-12-10T00:00:00.000 → 2026-12-17T00:00:00.000; [2].data_as_of: 2026-12-10T00:00:00.000 → 2026-12-17T00:00:00.000
+2026-12-19,bls_laus_LASST060000000000003,State unemployment — LASST060000000000003,BLS,58,[0].period: M10 → M11; [0].periodName: October → November; [1].period: M09 → M10
+2026-12-19,bls_laus_LASST360000000000003,State unemployment — LASST360000000000003,BLS,61,[0].period: M10 → M11; [0].periodName: October → November; [0].value: 4.2 → 4.1
+2026-12-19,bls_laus_LASST480000000000003,State unemployment — LASST480000000000003,BLS,58,[0].period: M10 → M11; [0].periodName: October → November; [0].value: 4.4 → 4.3
+2026-12-19,bls_laus_LASST170000000000003,State unemployment — LASST170000000000003,BLS,65,[0].period: M10 → M11; [0].periodName: October → November; [0].value: 4.5 → 4.3
+2026-12-19,bls_laus_LASST120000000000003,State unemployment — LASST120000000000003,BLS,68,[0].period: M10 → M11; [0].periodName: October → November; [0].value: 4.3 → 4.1
+2026-12-19,bls_ces_SMS06000000000000001,State payroll — SMS06000000000000001,BLS,67,[0].period: M10 → M11; [0].periodName: October → November; [0].value: 18211.2 → 18226.5
+2026-12-19,bls_ces_SMS36000000000000001,State payroll — SMS36000000000000001,BLS,68,[0].period: M10 → M11; [0].periodName: October → November; [0].value: 9948.9 → 9947.8
+2026-12-19,bls_ces_SMS48000000000000001,State payroll — SMS48000000000000001,BLS,68,[0].period: M10 → M11; [0].periodName: October → November; [0].value: 14500.5 → 14524.9
+2026-12-19,bls_ces_SMS17000000000000001,State payroll — SMS17000000000000001,BLS,68,[0].period: M10 → M11; [0].periodName: October → November; [0].value: 6179.0 → 6182.1
+2026-12-19,bls_ces_SMS12000000000000001,State payroll — SMS12000000000000001,BLS,68,[0].period: M10 → M11; [0].periodName: October → November; [0].value: 10043.2 → 10051.3
