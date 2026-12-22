@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "total": 35,
   "new": 0,
-  "unchanged": 34,
+  "unchanged": 32,
   "revised": 0,
-  "failed": 1,
+  "failed": 3,
   "revisions": [],
   "results": [
     {
@@ -123,7 +123,7 @@
       "series_id": "bea_sgdp_06",
       "series_name": "State GDP \u2014 California",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
       "is_new": false
     },
@@ -163,7 +163,7 @@
       "series_id": "bea_pinc_48",
       "series_name": "Personal income \u2014 Texas",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
       "is_new": false
     },
