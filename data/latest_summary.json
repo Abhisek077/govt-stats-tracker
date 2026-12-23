@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "total": 35,
   "new": 0,
-  "unchanged": 32,
+  "unchanged": 33,
   "revised": 0,
-  "failed": 3,
+  "failed": 2,
   "revisions": [],
   "results": [
     {
@@ -163,7 +163,7 @@
       "series_id": "bea_pinc_48",
       "series_name": "Personal income \u2014 Texas",
       "agency": "BEA",
-      "status": "fetch_failed",
+      "status": "unchanged",
       "diff_count": 0,
       "is_new": false
     },
