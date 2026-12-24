@@ -180,6 +180,18 @@ class BadReplies(unittest.TestCase):
             self.assertEqual(works, got == [1])
             self.assertEqual({503: min(tries, 5), 400: 1}[code], len(calls))
 
+    def test_table_that_fills_the_row_limit_is_refused(self):
+        with Replies([{"a": 1}, {"a": 2}]):
+            self.assertEqual(2, len(t.fetch_cdc_table("x", limit=3)))
+            self.assertIn("limit", t.fetch_cdc_table("x", limit=2).reason)
+
+    def test_same_rows_in_another_order_are_not_saved_again(self):
+        a, b = month("M03", "5.1"), month("M04", "5.3")
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(t, "DATA_DIR", Path(tmp)):
+            t.process(LAUS, "x", "BLS", [a, b], "2026-01-01")
+            t.process(LAUS, "x", "BLS", [b, a], "2026-01-02")
+            self.assertEqual(1, len(t.vintage_files(LAUS)))
+
     def test_refused_bls_request_marks_every_series_failed(self):
         with Replies({"status": "REQUEST_NOT_PROCESSED", "message": ["daily limit"], "Results": {}}):
             got = t.fetch_bls(["A", "B"])

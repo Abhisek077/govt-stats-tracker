@@ -253,6 +253,21 @@ def fetch_cdc(resource_id, params):
     )
 
 
+def fetch_cdc_table(resource_id, limit=50000):
+    """Every row of a CDC table, in a fixed order."""
+
+    d = fetch_encoded(
+        f"https://data.cdc.gov/resource/{resource_id}.json",
+        {"$limit": str(limit), "$order": ":id"},
+        timeout=120
+    )
+
+    if isinstance(d, list) and len(d) >= limit:
+        return Failed(f"table has outgrown the {limit}-row limit, raise it")
+
+    return d
+
+
 # ── What each feed holds ──────────────────────────────────────────────────────
 # key    : fields that say which record this is
 # values : the published numbers; a change in one of these is a revision
@@ -631,8 +646,6 @@ def process(series_id, name, agency, data, today):
 
         return r
 
-    save_vintage(series_id, today, data)
-
     change = compare(series_id, prev, data)
 
     if change is None:
@@ -641,6 +654,8 @@ def process(series_id, name, agency, data, today):
         r["status"] = "unchanged"
 
         return r
+
+    save_vintage(series_id, today, data)
 
     log_change(today, series_id, name, agency, change)
 
@@ -882,9 +897,7 @@ def run():
         "cdc_weekly_flu_pneumonia",
         "Weekly flu/pneumonia/COVID deaths by state",
         "CDC",
-        fetch_json(
-            "https://data.cdc.gov/resource/r8kw-7aab.json?$limit=2000"
-        ),
+        fetch_cdc_table("r8kw-7aab"),
         today
     ))
 
