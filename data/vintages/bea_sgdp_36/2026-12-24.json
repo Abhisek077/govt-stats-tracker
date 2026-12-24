@@ -1,0 +1,173 @@
+[
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1868594.3",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2024Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1862316.2",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2024Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1842765.5",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2024Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1806960.3",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2024Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1793994.9",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2023Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1788416.7",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2023Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1763117.6",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2023Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1760009.3",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2023Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1761921.0",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2022Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1763319.5",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2022Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1756052.4",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2022Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1775324.6",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2022Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1981604.3",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2026Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1962063.0",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2026Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1942802.2",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2026Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1918103.7",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2025Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1899118.6",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2025Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1875553.6",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2025Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1870601.2",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2025Q1",
+    "UNIT_MULT": "6"
+  }
+]

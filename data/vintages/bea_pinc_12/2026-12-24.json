@@ -1,0 +1,47 @@
+[
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "1367572007",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2021",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "1464221342",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2022",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "1630807262",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2023",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "1742136243",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2024",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "1838181179",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2025",
+    "UNIT_MULT": "3"
+  }
+]

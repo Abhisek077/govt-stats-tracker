@@ -1,0 +1,47 @@
+[
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "3021298901",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2022",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "3020255402",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2021",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "3579656847",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2025",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "3415317163",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2024",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "3186186445",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2023",
+    "UNIT_MULT": "3"
+  }
+]

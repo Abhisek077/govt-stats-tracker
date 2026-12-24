@@ -1,0 +1,173 @@
+[
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1355688.2",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2024Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1346717.7",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2024Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1330135.9",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2024Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1322622.5",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2024Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1316963.2",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2023Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1301995.9",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2023Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1291711.8",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2023Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1289446.8",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2023Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1270964.1",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2022Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1259143.3",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2022Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1239130.5",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2022Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1218487.5",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2022Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1425530.3",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2026Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1411321.1",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2026Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1400893.9",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2026Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1392650.7",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2025Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1381911.7",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2025Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1369928.7",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2025Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1362161.6",
+    "GeoFips": "12000",
+    "GeoName": "Florida",
+    "TimePeriod": "2025Q1",
+    "UNIT_MULT": "6"
+  }
+]

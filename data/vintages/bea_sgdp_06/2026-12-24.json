@@ -1,0 +1,173 @@
+[
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3356612.6",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2024Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3322487.5",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2024Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3293171.4",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2024Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3276457.2",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2024Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3244836.0",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2023Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3218054.2",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2023Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3195147.5",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2023Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3157555.9",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2023Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3143752.6",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2022Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3157602.7",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2022Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3163864.8",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2022Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3179393.6",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2022Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3549390.6",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2026Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3515203.1",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2026Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3493858.3",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2026Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3466093.5",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2025Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3486600.5",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2025Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3393430.3",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2025Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "3371248.4",
+    "GeoFips": "06000",
+    "GeoName": "California",
+    "TimePeriod": "2025Q1",
+    "UNIT_MULT": "6"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "1787691192",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2021",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "1921030107",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2022",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "2083871345",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2023",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "2198104828",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2024",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "2319750737",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2025",
+    "UNIT_MULT": "3"
+  }
+]

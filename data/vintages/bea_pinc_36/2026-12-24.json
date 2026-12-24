@@ -1,0 +1,47 @@
+[
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "1526462174",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2022",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "1516325233",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2021",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "1830297098",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2025",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "1736824197",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2024",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "1632982361",
+    "GeoFips": "36000",
+    "GeoName": "New York",
+    "TimePeriod": "2023",
+    "UNIT_MULT": "3"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "849781801",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2021",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "859166669",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2022",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "913512317",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2023",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "959173637",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2024",
+    "UNIT_MULT": "3"
+  },
+  {
+    "CL_UNIT": "Thousands of dollars",
+    "Code": "CAINC1-1",
+    "DataValue": "1004649925",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2025",
+    "UNIT_MULT": "3"
+  }
+]

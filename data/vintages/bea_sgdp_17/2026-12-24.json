@@ -1,0 +1,173 @@
+[
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "932064.9",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2024Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "926894.4",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2024Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "922121.3",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2024Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "916149.0",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2024Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "911972.1",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2023Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "903344.1",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2023Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "897996.2",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2023Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "897257.5",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2023Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "891099.1",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2022Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "883252.6",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2022Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "882601.2",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2022Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "887551.1",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2022Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "977011.0",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2026Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "967139.3",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2026Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "962067.5",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2026Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "953015.7",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2025Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "955716.8",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2025Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "949926.0",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2025Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "933459.2",
+    "GeoFips": "17000",
+    "GeoName": "Illinois",
+    "TimePeriod": "2025Q1",
+    "UNIT_MULT": "6"
+  }
+]

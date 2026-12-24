@@ -1,0 +1,173 @@
+[
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "2298785.5",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2024Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "2284640.4",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2024Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "2258647.5",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2024Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "2237726.5",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2024Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "2235055.7",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2023Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "2207595.0",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2023Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "2170713.4",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2023Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "2142232.8",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2023Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "2062125.1",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2022Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "2011322.2",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2022Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1976357.4",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2022Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "1969516.3",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2022Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "2414336.2",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2026Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "2376525.1",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2026Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "2363423.9",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2026Q1",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "2359703.7",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2025Q4",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "2349423.2",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2025Q3",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "2337094.7",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2025Q2",
+    "UNIT_MULT": "6"
+  },
+  {
+    "CL_UNIT": "Millions of chained 2017 dollars",
+    "Code": "SQGDP9-1",
+    "DataValue": "2292030.8",
+    "GeoFips": "48000",
+    "GeoName": "Texas",
+    "TimePeriod": "2025Q1",
+    "UNIT_MULT": "6"
+  }
+]
