@@ -33,6 +33,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
         with:
+          ref: ${{ github.ref_name }}  # Newest commit, so "Re-run" does not start from an old one
           fetch-depth: 0  # Full history for proper git operations
 
       - name: Set up Python 3.11
