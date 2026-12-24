@@ -2,7 +2,7 @@
 generate_dashboard.py — Builds docs/index.html from data/
 """
 
-import json, datetime
+import json, datetime, html as html_lib
 from pathlib import Path
 
 SUMMARY  = Path("data/latest_summary.json")
@@ -65,6 +65,7 @@ def build():
           <div class="agency-name">{agency}</div>
           <div class="agency-stats">
             <span class="a-total">{total} series</span>
+            <span class="a-total">{f"{counts['failed']} no data" if counts['failed'] else ""}</span>
             <span class="a-rev" style="color:{'#f59e0b' if counts['revised'] else '#64748b'}">{counts['revised']} revised</span>
           </div>
           <div class="agency-bar"><div class="agency-bar-fill" style="width:{bar_w}%"></div></div>
@@ -79,11 +80,32 @@ def build():
           <td><span class="agency-badge">{rev.get('agency','')}</span></td>
           <td>{rev.get('series_name','')[:60]}</td>
           <td class="td-mono td-rev">{rev.get('diff_count','')}</td>
-          <td class="td-sample">{rev.get('sample_diff','')[:120]}</td>
+          <td class="td-sample">{html_lib.escape(rev.get('sample_diff','')[:120])}</td>
         </tr>"""
 
     if not rev_rows:
         rev_rows = '<tr><td colspan="5" class="td-empty">No revisions detected yet — accumulating baseline vintages</td></tr>'
+
+    # Feeds that gave no usable data in the latest poll
+    broken = [r for r in summary.get("results", []) if r["status"] == "fetch_failed"]
+    broken_rows = "".join(f"""
+        <tr>
+          <td><span class="agency-badge">{r['agency']}</span></td>
+          <td>{html_lib.escape(r['series_name'])}</td>
+          <td class="td-sample">{html_lib.escape(r.get('reason', 'fetch failed')[:200])}</td>
+        </tr>""" for r in broken)
+
+    broken_section = f"""
+  <div class="section">
+    <div class="section-title">No data in the latest poll</div>
+    <div style="overflow-x:auto">
+      <table>
+        <thead><tr><th>Agency</th><th>Series</th><th>Reason</th></tr></thead>
+        <tbody>{broken_rows}</tbody>
+      </table>
+    </div>
+  </div>
+""" if broken else ""
 
     html = f"""<!DOCTYPE html>
 <html lang="en">
@@ -119,7 +141,7 @@ def build():
 
   .agency-row{{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #f5f5f4}}
   .agency-name{{font-weight:600;width:60px;font-size:13px}}
-  .agency-stats{{display:flex;gap:12px;font-size:12px;width:180px}}
+  .agency-stats{{display:flex;gap:12px;font-size:12px;width:240px}}
   .a-total{{color:var(--muted)}}
   .a-rev{{font-weight:600}}
   .agency-bar{{flex:1;height:6px;background:#f5f5f4;border-radius:3px;overflow:hidden}}
@@ -164,6 +186,7 @@ def build():
     {agency_rows}
   </div>
 
+{broken_section}
   <div class="section">
     <div class="section-title">Revision log</div>
     <div style="overflow-x:auto">
@@ -178,6 +201,7 @@ def build():
     <div class="footer-note">
       This dataset preserves the exact values published by US federal agencies at each polling date.
       When agencies silently revise historical figures, the revision is logged with before/after values.
+      New months and wording changes are kept in data/change_log.csv and not counted as revisions.
       All data is from public government APIs. Not affiliated with any federal agency.<br><br>
       <strong>Why this matters:</strong> Silent revisions to government statistics shift federal funding allocations,
       change policy conclusions, and alter historical narratives — but are not systematically recorded anywhere.

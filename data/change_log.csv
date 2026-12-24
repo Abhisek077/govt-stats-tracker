@@ -1,0 +1,190 @@
+date,series_id,series_name,agency,kind,values_revised,records_added,records_gone,labels_changed,sample
+2026-05-13,bls_cpi_CUURS12ASA0,Metro CPI — CUURS12ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-05-13,bls_cpi_CUURS23ASA0,Metro CPI — CUURS23ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-05-13,bls_cpi_CUURS49ASA0,Metro CPI — CUURS49ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-05-14,cdc_overdose_provisional,Provisional drug overdose deaths,CDC,revision,3682,37,37,4745,MI 2025 September 12 month-ending Methadone (T40.3) data_value: 64 → 70; MI 2025 September 12 month-ending Methadone (T40.3) predicted_value: 68 → 72; AZ 2025 September 12 month-ending Number of Deaths data_value: 72159 → 72161
+2026-05-15,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,428,6,6,1995,By Week United States 2024 52 2024-12-22 2024-12-28 influenza_deaths: 424 → 425; By Week United States 2024 52 2024-12-22 2024-12-28 pneumonia_influenza_or_covid_19_deaths: 4624 → 4625; By Week United States 2025 2 2025-01-05 2025-01-11 pneumonia_deaths: 4687 → 4686
+2026-05-20,bls_laus_LASST060000000000003,State unemployment — LASST060000000000003,BLS,label_change,0,0,0,11,"11 notes or labels changed, no numbers"
+2026-05-20,bls_laus_LASST120000000000003,State unemployment — LASST120000000000003,BLS,label_change,0,0,0,11,"11 notes or labels changed, no numbers"
+2026-05-20,bls_laus_LASST170000000000003,State unemployment — LASST170000000000003,BLS,label_change,0,0,0,11,"11 notes or labels changed, no numbers"
+2026-05-20,bls_laus_LASST360000000000003,State unemployment — LASST360000000000003,BLS,label_change,0,0,0,11,"11 notes or labels changed, no numbers"
+2026-05-20,bls_laus_LASST480000000000003,State unemployment — LASST480000000000003,BLS,label_change,0,0,0,11,"11 notes or labels changed, no numbers"
+2026-05-22,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,406,6,6,1996,By Week United States 2024 38 2024-09-15 2024-09-21 covid_19_deaths: 1103 → 1104; By Week United States 2024 38 2024-09-15 2024-09-21 pneumonia_influenza_or_covid_19_deaths: 3970 → 3971; By Week United States 2024/2025 1 2024-12-29 2025-01-04 total_deaths: 64884 → 64886
+2026-05-23,bls_ces_SMS06000000000000001,State payroll — SMS06000000000000001,BLS,revision,1,1,0,2,2026 M03 value: 18154.2 → 18163.0
+2026-05-23,bls_ces_SMS12000000000000001,State payroll — SMS12000000000000001,BLS,revision,1,1,0,2,2026 M03 value: 9993.2 → 9992.4
+2026-05-23,bls_ces_SMS17000000000000001,State payroll — SMS17000000000000001,BLS,revision,1,1,0,2,2026 M03 value: 6145.5 → 6147.4
+2026-05-23,bls_ces_SMS36000000000000001,State payroll — SMS36000000000000001,BLS,revision,1,1,0,2,2026 M03 value: 9978.5 → 9979.0
+2026-05-23,bls_ces_SMS48000000000000001,State payroll — SMS48000000000000001,BLS,revision,1,1,0,2,2026 M03 value: 14403.5 → 14394.0
+2026-05-23,bls_laus_LASST060000000000003,State unemployment — LASST060000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-05-23,bls_laus_LASST120000000000003,State unemployment — LASST120000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-05-23,bls_laus_LASST170000000000003,State unemployment — LASST170000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-05-23,bls_laus_LASST360000000000003,State unemployment — LASST360000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-05-23,bls_laus_LASST480000000000003,State unemployment — LASST480000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-05-24,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-05-25,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-05-29,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,368,5,5,1998,By Week United States 2025 2 2025-01-05 2025-01-11 total_deaths: 67717 → 67716; By Week United States 2025 4 2025-01-19 2025-01-25 total_deaths: 68182 → 68181; By Week United States 2025 8 2025-02-16 2025-02-22 total_deaths: 67249 → 67248
+2026-05-31,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-06-01,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-06-03,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-06-05,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-06-07,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-06-09,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-06-11,bls_cpi_CUURS12ASA0,Metro CPI — CUURS12ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-06-11,bls_cpi_CUURS23ASA0,Metro CPI — CUURS23ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-06-11,bls_cpi_CUURS35ASA0,Metro CPI — CUURS35ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-06-11,bls_cpi_CUURS49ASA0,Metro CPI — CUURS49ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-06-11,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-06-12,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,409,10,10,1992,By Week United States 2024/2025 1 2024-12-29 2025-01-04 pneumonia_deaths: 4405 → 4406; By Week United States 2024/2025 1 2024-12-29 2025-01-04 pneumonia_influenza_or_covid_19_deaths: 5708 → 5709; By Week United States 2024/2025 1 2024-12-29 2025-01-04 total_deaths: 64886 → 64888
+2026-06-12,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-06-13,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-06-17,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-06-18,cdc_overdose_provisional,Provisional drug overdose deaths,CDC,revision,2649,630,630,3526,"NJ 2025 September 12 month-ending Natural & semi-synthetic opioids, incl. methadone (T40.2, T40.3) data_value: 252 → 256; NJ 2025 September 12 month-ending Natural & semi-synthetic opioids, incl. methadone (T40.2, T40.3) predicted_value: 261 → 262; OH 2025 September 12 month-ending Opioids (T40.0-T4"
+2026-06-18,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-06-19,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-06-21,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-06-23,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-06-24,bls_ces_SMS06000000000000001,State payroll — SMS06000000000000001,BLS,revision,1,1,0,2,2026 M04 value: 18159.7 → 18163.0
+2026-06-24,bls_ces_SMS12000000000000001,State payroll — SMS12000000000000001,BLS,revision,1,1,0,2,2026 M04 value: 10032.9 → 10026.3
+2026-06-24,bls_ces_SMS17000000000000001,State payroll — SMS17000000000000001,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-06-24,bls_ces_SMS36000000000000001,State payroll — SMS36000000000000001,BLS,revision,1,1,0,2,2026 M04 value: 9968.4 → 9977.7
+2026-06-24,bls_ces_SMS48000000000000001,State payroll — SMS48000000000000001,BLS,revision,1,1,0,2,2026 M04 value: 14394.3 → 14401.4
+2026-06-24,bls_laus_LASST060000000000003,State unemployment — LASST060000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-06-24,bls_laus_LASST120000000000003,State unemployment — LASST120000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-06-24,bls_laus_LASST170000000000003,State unemployment — LASST170000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-06-24,bls_laus_LASST360000000000003,State unemployment — LASST360000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-06-24,bls_laus_LASST480000000000003,State unemployment — LASST480000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-06-26,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,520,10,10,1993,By Week United States 2022 1 2022-01-02 2022-01-08 total_deaths: 79876 → 79875; By Week United States 2022 2 2022-01-09 2022-01-15 total_deaths: 85144 → 85143; By Week United States 2022 4 2022-01-23 2022-01-29 total_deaths: 85145 → 85144
+2026-06-28,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-07-04,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-07-05,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-07-10,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,400,10,10,1992,By Week United States 2024/2025 1 2024-12-29 2025-01-04 total_deaths: 64889 → 64887; By Week United States 2025 2 2025-01-05 2025-01-11 covid_19_deaths: 1052 → 1051; By Week United States 2025 2 2025-01-05 2025-01-11 pneumonia_and_covid_19_deaths: 421 → 420
+2026-07-10,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-07-15,bls_cpi_CUURS12ASA0,Metro CPI — CUURS12ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-07-15,bls_cpi_CUURS23ASA0,Metro CPI — CUURS23ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-07-15,bls_cpi_CUURS49ASA0,Metro CPI — CUURS49ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-07-16,cdc_overdose_provisional,Provisional drug overdose deaths,CDC,revision,2450,693,693,11238,"YC 2026 January 12 month-ending Synthetic opioids, excl. methadone (T40.4) data_value: 1235 → 1244; YC 2026 January 12 month-ending Synthetic opioids, excl. methadone (T40.4) predicted_value: 1282 → 1267; YC 2026 January 12 month-ending Psychostimulants with abuse potential (T43.6) data_value: 183 →"
+2026-07-17,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,338,5,5,1997,By Week United States 2022 15 2022-04-10 2022-04-16 total_deaths: 57935 → 57934; By Week United States 2022 21 2022-05-22 2022-05-28 total_deaths: 57193 → 57192; By Week United States 2024/2025 1 2024-12-29 2025-01-04 total_deaths: 64887 → 64888
+2026-07-19,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-07-21,cdc_brfss,BRFSS behavioral risk estimates,CDC,revision,3337,672,672,168,2024 WY _MAM402Y RESP186 RACE01 Crude Prevalence confidence_limit_high: 68.9 → 68.89999999999999; 2024 WY _MAM402Y RESP187 RACE01 Crude Prevalence confidence_limit_low: 31.1 → 31.100000000000005; 2024 WY _MAM402Y RESP187 RACE01 Crude Prevalence data_value: 34.26 → 34.260000000000005
+2026-07-22,bls_ces_SMS06000000000000001,State payroll — SMS06000000000000001,BLS,revision,1,1,0,2,2026 M05 value: 18166.1 → 18147.4
+2026-07-22,bls_ces_SMS12000000000000001,State payroll — SMS12000000000000001,BLS,revision,1,1,0,2,2026 M05 value: 10024.3 → 10022.2
+2026-07-22,bls_ces_SMS17000000000000001,State payroll — SMS17000000000000001,BLS,revision,1,1,0,2,2026 M05 value: 6164.8 → 6162.9
+2026-07-22,bls_ces_SMS36000000000000001,State payroll — SMS36000000000000001,BLS,revision,1,1,0,2,2026 M05 value: 9991.4 → 9994.2
+2026-07-22,bls_ces_SMS48000000000000001,State payroll — SMS48000000000000001,BLS,revision,1,1,0,2,2026 M05 value: 14419.2 → 14426.2
+2026-07-22,bls_laus_LASST060000000000003,State unemployment — LASST060000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-07-22,bls_laus_LASST120000000000003,State unemployment — LASST120000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-07-22,bls_laus_LASST170000000000003,State unemployment — LASST170000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-07-22,bls_laus_LASST360000000000003,State unemployment — LASST360000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-07-22,bls_laus_LASST480000000000003,State unemployment — LASST480000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-07-24,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,315,5,5,1998,By Week United States 2024/2025 1 2024-12-29 2025-01-04 total_deaths: 64888 → 64889; By Week United States 2025 5 2025-01-26 2025-02-01 influenza_deaths: 1531 → 1532; By Week United States 2025 5 2025-01-26 2025-02-01 pneumonia_influenza_or_covid_19_deaths: 6717 → 6718
+2026-07-26,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-07-31,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,288,5,5,1999,By Week United States 2025 8 2025-02-16 2025-02-22 total_deaths: 67252 → 67253; By Week United States 2025 9 2025-02-23 2025-03-01 influenza_deaths: 1513 → 1512; By Week United States 2025 9 2025-02-23 2025-03-01 pneumonia_deaths: 4500 → 4501
+2026-08-09,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-08-13,bls_cpi_CUURS12ASA0,Metro CPI — CUURS12ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-08-13,bls_cpi_CUURS23ASA0,Metro CPI — CUURS23ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-08-13,bls_cpi_CUURS35ASA0,Metro CPI — CUURS35ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-08-13,bls_cpi_CUURS49ASA0,Metro CPI — CUURS49ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-08-13,cdc_overdose_provisional,Provisional drug overdose deaths,CDC,revision,2771,639,639,3164,YC 2026 January 12 month-ending Natural & semi-synthetic opioids (T40.2) data_value: 202 → 205; YC 2026 January 12 month-ending Natural & semi-synthetic opioids (T40.2) predicted_value: 207 → 206; YC 2026 January 12 month-ending Number of Drug Overdose Deaths data_value: 1918 → 1940
+2026-08-14,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,685,10,10,1995,By Week United States 2021/2022 52 2021-12-26 2022-01-01 total_deaths: 74460 → 74462; By Week United States 2022 1 2022-01-02 2022-01-08 covid_19_deaths: 15160 → 15158; By Week United States 2022 1 2022-01-02 2022-01-08 influenza_deaths: 190 → 189
+2026-08-16,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-08-21,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,270,5,5,1999,By Week United States 2025/2026 53 2025-12-28 2026-01-03 pneumonia_deaths: 4025 → 4026; By Week United States 2025/2026 53 2025-12-28 2026-01-03 pneumonia_influenza_or_covid_19_deaths: 5462 → 5463; By Week United States 2025/2026 53 2025-12-28 2026-01-03 total_deaths: 64938 → 64939
+2026-08-22,bls_ces_SMS06000000000000001,State payroll — SMS06000000000000001,BLS,revision,1,1,0,2,2026 M06 value: 18144.5 → 18153.5
+2026-08-22,bls_ces_SMS12000000000000001,State payroll — SMS12000000000000001,BLS,revision,1,1,0,2,2026 M06 value: 10033.3 → 10032.8
+2026-08-22,bls_ces_SMS17000000000000001,State payroll — SMS17000000000000001,BLS,revision,1,1,0,2,2026 M06 value: 6164.4 → 6164.7
+2026-08-22,bls_ces_SMS36000000000000001,State payroll — SMS36000000000000001,BLS,revision,1,1,0,2,2026 M06 value: 9992.8 → 9982.6
+2026-08-22,bls_ces_SMS48000000000000001,State payroll — SMS48000000000000001,BLS,revision,1,1,0,2,2026 M06 value: 14469.6 → 14466.4
+2026-08-22,bls_laus_LASST060000000000003,State unemployment — LASST060000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-08-22,bls_laus_LASST120000000000003,State unemployment — LASST120000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-08-22,bls_laus_LASST170000000000003,State unemployment — LASST170000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-08-22,bls_laus_LASST360000000000003,State unemployment — LASST360000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-08-22,bls_laus_LASST480000000000003,State unemployment — LASST480000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-08-27,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,244,5,5,1997,By Week United States 2025/2026 53 2025-12-28 2026-01-03 total_deaths: 64939 → 64943; By Week United States 2026 1 2026-01-04 2026-01-10 covid_19_deaths: 513 → 514; By Week United States 2026 1 2026-01-04 2026-01-10 influenza_deaths: 1290 → 1289
+2026-09-01,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-09-03,bls_laus_LASST060000000000003,State unemployment — LASST060000000000003,BLS,label_change,0,0,0,11,"11 notes or labels changed, no numbers"
+2026-09-03,bls_laus_LASST120000000000003,State unemployment — LASST120000000000003,BLS,label_change,0,0,0,11,"11 notes or labels changed, no numbers"
+2026-09-03,bls_laus_LASST170000000000003,State unemployment — LASST170000000000003,BLS,label_change,0,0,0,11,"11 notes or labels changed, no numbers"
+2026-09-03,bls_laus_LASST360000000000003,State unemployment — LASST360000000000003,BLS,label_change,0,0,0,11,"11 notes or labels changed, no numbers"
+2026-09-03,bls_laus_LASST480000000000003,State unemployment — LASST480000000000003,BLS,label_change,0,0,0,11,"11 notes or labels changed, no numbers"
+2026-09-04,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,240,5,5,1998,By Week United States 2025/2026 53 2025-12-28 2026-01-03 total_deaths: 64943 → 64945; By Week United States 2026 1 2026-01-04 2026-01-10 total_deaths: 66190 → 66196; By Week United States 2026 2 2026-01-11 2026-01-17 pneumonia_deaths: 4153 → 4154
+2026-09-04,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,new_data,0,88,88,0,"88 new records, 88 no longer listed"
+2026-09-11,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,252,5,5,1997,By Week United States 2025/2026 53 2025-12-28 2026-01-03 influenza_deaths: 1190 → 1191; By Week United States 2025/2026 53 2025-12-28 2026-01-03 pneumonia_influenza_or_covid_19_deaths: 5463 → 5464; By Week United States 2026 1 2026-01-04 2026-01-10 influenza_deaths: 1289 → 1290
+2026-09-12,bls_cpi_CUURS12ASA0,Metro CPI — CUURS12ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-09-12,bls_cpi_CUURS23ASA0,Metro CPI — CUURS23ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-09-12,bls_cpi_CUURS49ASA0,Metro CPI — CUURS49ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-09-16,cdc_brfss,BRFSS behavioral risk estimates,CDC,new_data,0,5000,5000,0,"5000 new records, 5000 no longer listed"
+2026-09-17,cdc_overdose_provisional,Provisional drug overdose deaths,CDC,revision,1593,639,639,2147,OK 2026 March 12 month-ending Methadone (T40.3) predicted_value: 17 → 16; CO 2026 March 12 month-ending Psychostimulants with abuse potential (T43.6) data_value: 907 → 908; CO 2026 March 12 month-ending Psychostimulants with abuse potential (T43.6) predicted_value: 907 → 908
+2026-09-18,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,291,5,5,2000,By Week United States 2024 14 2024-03-31 2024-04-06 pneumonia_deaths: 3582 → 3581; By Week United States 2024 14 2024-03-31 2024-04-06 pneumonia_influenza_or_covid_19_deaths: 4159 → 4158; By Week United States 2024 42 2024-10-13 2024-10-19 covid_19_deaths: 739 → 738
+2026-09-19,bls_ces_SMS06000000000000001,State payroll — SMS06000000000000001,BLS,revision,1,1,0,2,2026 M07 value: 18133.0 → 18137.8
+2026-09-19,bls_ces_SMS12000000000000001,State payroll — SMS12000000000000001,BLS,revision,1,1,0,2,2026 M07 value: 10037.3 → 10029.8
+2026-09-19,bls_ces_SMS17000000000000001,State payroll — SMS17000000000000001,BLS,revision,1,1,0,2,2026 M07 value: 6176.4 → 6180.0
+2026-09-19,bls_ces_SMS36000000000000001,State payroll — SMS36000000000000001,BLS,revision,1,1,0,2,2026 M07 value: 9960.7 → 9969.5
+2026-09-19,bls_ces_SMS48000000000000001,State payroll — SMS48000000000000001,BLS,revision,1,1,0,2,2026 M07 value: 14468.0 → 14463.7
+2026-09-19,bls_laus_LASST060000000000003,State unemployment — LASST060000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-09-19,bls_laus_LASST120000000000003,State unemployment — LASST120000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-09-19,bls_laus_LASST170000000000003,State unemployment — LASST170000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-09-19,bls_laus_LASST360000000000003,State unemployment — LASST360000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-09-19,bls_laus_LASST480000000000003,State unemployment — LASST480000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-09-25,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,272,5,5,1997,By Week United States 2024 17 2024-04-21 2024-04-27 pneumonia_deaths: 3319 → 3318; By Week United States 2024 17 2024-04-21 2024-04-27 pneumonia_influenza_or_covid_19_deaths: 3697 → 3696; By Week United States 2024 40 2024-09-29 2024-10-05 influenza_deaths: 34 → 33
+2026-10-02,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,263,5,5,1996,By Week United States 2024 52 2024-12-22 2024-12-28 pneumonia_and_covid_19_deaths: 302 → 301; By Week United States 2024 52 2024-12-22 2024-12-28 pneumonia_deaths: 3833 → 3832; By Week United States 2025 11 2025-03-09 2025-03-15 pneumonia_deaths: 4068 → 4067
+2026-10-08,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,271,5,5,1996,By Week United States 2025 6 2025-02-02 2025-02-08 total_deaths: 68435 → 68434; By Week United States 2025 15 2025-04-06 2025-04-12 total_deaths: 58969 → 58968; By Week United States 2025 27 2025-06-29 2025-07-05 total_deaths: 56353 → 56352
+2026-10-14,bls_cpi_CUURS12ASA0,Metro CPI — CUURS12ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-10-14,bls_cpi_CUURS23ASA0,Metro CPI — CUURS23ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-10-14,bls_cpi_CUURS35ASA0,Metro CPI — CUURS35ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-10-14,bls_cpi_CUURS49ASA0,Metro CPI — CUURS49ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-10-15,cdc_overdose_provisional,Provisional drug overdose deaths,CDC,revision,1746,639,639,4000,"NC 2026 March 12 month-ending Natural & semi-synthetic opioids, incl. methadone (T40.2, T40.3) data_value: 347 → 355; NC 2026 March 12 month-ending Natural & semi-synthetic opioids, incl. methadone (T40.2, T40.3) predicted_value: 365 → 370; NC 2026 March 12 month-ending Natural, semi-synthetic, & sy"
+2026-10-16,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,265,5,5,1997,By Week United States 2025 42 2025-10-12 2025-10-18 total_deaths: 56901 → 56900; By Week United States 2026 1 2026-01-04 2026-01-10 total_deaths: 66213 → 66214; By Week United States 2026 2 2026-01-11 2026-01-17 pneumonia_deaths: 4157 → 4158
+2026-10-16,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-10-20,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-10-21,bls_ces_SMS06000000000000001,State payroll — SMS06000000000000001,BLS,revision,1,1,0,2,2026 M08 value: 18177.2 → 18160.9
+2026-10-21,bls_ces_SMS12000000000000001,State payroll — SMS12000000000000001,BLS,revision,1,1,0,2,2026 M08 value: 10051.6 → 10040.1
+2026-10-21,bls_ces_SMS17000000000000001,State payroll — SMS17000000000000001,BLS,revision,1,1,0,2,2026 M08 value: 6175.6 → 6171.7
+2026-10-21,bls_ces_SMS36000000000000001,State payroll — SMS36000000000000001,BLS,revision,1,1,0,2,2026 M08 value: 9946.0 → 9950.8
+2026-10-21,bls_ces_SMS48000000000000001,State payroll — SMS48000000000000001,BLS,revision,1,1,0,2,2026 M08 value: 14469.3 → 14472.4
+2026-10-21,bls_laus_LASST060000000000003,State unemployment — LASST060000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-10-21,bls_laus_LASST120000000000003,State unemployment — LASST120000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-10-21,bls_laus_LASST170000000000003,State unemployment — LASST170000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-10-21,bls_laus_LASST360000000000003,State unemployment — LASST360000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-10-21,bls_laus_LASST480000000000003,State unemployment — LASST480000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-10-23,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,277,5,5,1997,By Week United States 2025/2026 53 2025-12-28 2026-01-03 pneumonia_deaths: 4029 → 4028; By Week United States 2025/2026 53 2025-12-28 2026-01-03 pneumonia_influenza_or_covid_19_deaths: 5468 → 5467; By Week United States 2025/2026 53 2025-12-28 2026-01-03 total_deaths: 64947 → 64949
+2026-10-29,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,275,5,5,1998,By Week United States 2025/2026 53 2025-12-28 2026-01-03 influenza_deaths: 1192 → 1194; By Week United States 2025/2026 53 2025-12-28 2026-01-03 pneumonia_deaths: 4028 → 4031; By Week United States 2025/2026 53 2025-12-28 2026-01-03 pneumonia_influenza_or_covid_19_deaths: 5467 → 5472
+2026-11-03,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-11-06,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,312,5,5,1996,By Week United States 2024/2025 1 2024-12-29 2025-01-04 pneumonia_deaths: 4405 → 4404; By Week United States 2024/2025 1 2024-12-29 2025-01-04 pneumonia_influenza_or_covid_19_deaths: 5708 → 5707; By Week United States 2025 11 2025-03-09 2025-03-15 pneumonia_deaths: 4067 → 4068
+2026-11-07,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-11-10,bls_cpi_CUURS12ASA0,Metro CPI — CUURS12ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-11-10,bls_cpi_CUURS23ASA0,Metro CPI — CUURS23ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-11-10,bls_cpi_CUURS49ASA0,Metro CPI — CUURS49ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-11-10,cdc_overdose_provisional,Provisional drug overdose deaths,CDC,revision,1941,639,639,2618,"VT 2026 May 12 month-ending Number of Deaths data_value: 6345 → 6347; NJ 2026 May 12 month-ending Natural & semi-synthetic opioids (T40.2) data_value: 158 → 159; GA 2026 May 12 month-ending Opioids (T40.0-T40.4,T40.6) data_value: 823 → 830"
+2026-11-13,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,290,5,5,1996,By Week United States 2025 10 2025-03-02 2025-03-08 pneumonia_deaths: 4281 → 4280; By Week United States 2025 10 2025-03-02 2025-03-08 pneumonia_influenza_or_covid_19_deaths: 5836 → 5835; By Week United States 2025 14 2025-03-30 2025-04-05 pneumonia_deaths: 3547 → 3548
+2026-11-20,bls_ces_SMS06000000000000001,State payroll — SMS06000000000000001,BLS,revision,1,1,0,2,2026 M09 value: 18151.6 → 18164.1
+2026-11-20,bls_ces_SMS12000000000000001,State payroll — SMS12000000000000001,BLS,revision,1,1,0,2,2026 M09 value: 10045.4 → 10035.2
+2026-11-20,bls_ces_SMS17000000000000001,State payroll — SMS17000000000000001,BLS,revision,1,1,0,2,2026 M09 value: 6164.5 → 6167.3
+2026-11-20,bls_ces_SMS36000000000000001,State payroll — SMS36000000000000001,BLS,revision,1,1,0,2,2026 M09 value: 9970.4 → 9955.5
+2026-11-20,bls_ces_SMS48000000000000001,State payroll — SMS48000000000000001,BLS,revision,1,1,0,2,2026 M09 value: 14461.3 → 14469.9
+2026-11-20,bls_laus_LASST060000000000003,State unemployment — LASST060000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-11-20,bls_laus_LASST120000000000003,State unemployment — LASST120000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-11-20,bls_laus_LASST170000000000003,State unemployment — LASST170000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-11-20,bls_laus_LASST360000000000003,State unemployment — LASST360000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-11-20,bls_laus_LASST480000000000003,State unemployment — LASST480000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-11-20,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,311,5,5,1998,By Week United States 2025 4 2025-01-19 2025-01-25 pneumonia_deaths: 4768 → 4767; By Week United States 2025 4 2025-01-19 2025-01-25 pneumonia_influenza_or_covid_19_deaths: 6494 → 6493; By Week United States 2025 41 2025-10-05 2025-10-11 pneumonia_deaths: 3016 → 3015
+2026-11-21,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-11-25,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,283,5,5,1996,By Week United States 2025 50 2025-12-07 2025-12-13 covid_19_deaths: 245 → 246; By Week United States 2025 50 2025-12-07 2025-12-13 pneumonia_influenza_or_covid_19_deaths: 3886 → 3887; By Week United States 2025/2026 53 2025-12-28 2026-01-03 total_deaths: 64978 → 64979
+2026-11-30,hud_fmr_ca_detail,Fair Market Rents — California detail,HUD,label_change,0,0,0,88,"88 notes or labels changed, no numbers"
+2026-12-04,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,268,5,5,1995,By Week United States 2025 49 2025-11-30 2025-12-06 pneumonia_deaths: 3346 → 3347; By Week United States 2025 49 2025-11-30 2025-12-06 pneumonia_influenza_or_covid_19_deaths: 3599 → 3600; By Week United States 2026 1 2026-01-04 2026-01-10 pneumonia_deaths: 4342 → 4341
+2026-12-10,bls_cpi_CUURS12ASA0,Metro CPI — CUURS12ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-12-10,bls_cpi_CUURS23ASA0,Metro CPI — CUURS23ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-12-10,bls_cpi_CUURS35ASA0,Metro CPI — CUURS35ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-12-10,bls_cpi_CUURS49ASA0,Metro CPI — CUURS49ASA0,BLS,new_data,0,1,0,1,"1 new records, 0 no longer listed"
+2026-12-10,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,311,5,5,1995,By Week United States 2025 2 2025-01-05 2025-01-11 pneumonia_deaths: 4683 → 4684; By Week United States 2025 2 2025-01-05 2025-01-11 pneumonia_influenza_or_covid_19_deaths: 6264 → 6265; By Week United States 2025 3 2025-01-12 2025-01-18 influenza_deaths: 1017 → 1018
+2026-12-12,epa_tri_ca_2022,TRI toxic releases — CA 2022,EPA,label_change,0,0,0,15,"15 notes or labels changed, no numbers"
+2026-12-16,cdc_overdose_provisional,Provisional drug overdose deaths,CDC,revision,2573,639,639,3123,"KY 2026 May 12 month-ending Number of Deaths data_value: 51285 → 51298; WA 2026 May 12 month-ending Cocaine (T40.5) predicted_value: 419 → 418; OH 2026 May 12 month-ending Synthetic opioids, excl. methadone (T40.4) data_value: 1239 → 1241"
+2026-12-18,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,revision,292,5,5,1995,By Week United States 2025/2026 53 2025-12-28 2026-01-03 total_deaths: 64979 → 64980; By Week United States 2026 1 2026-01-04 2026-01-10 total_deaths: 66234 → 66238; By Week United States 2026 2 2026-01-11 2026-01-17 total_deaths: 64813 → 64812
+2026-12-19,bls_ces_SMS06000000000000001,State payroll — SMS06000000000000001,BLS,revision,1,1,0,2,2026 M10 value: 18211.2 → 18205.0
+2026-12-19,bls_ces_SMS12000000000000001,State payroll — SMS12000000000000001,BLS,revision,1,1,0,2,2026 M10 value: 10043.2 → 10046.7
+2026-12-19,bls_ces_SMS17000000000000001,State payroll — SMS17000000000000001,BLS,revision,1,1,0,2,2026 M10 value: 6179.0 → 6180.1
+2026-12-19,bls_ces_SMS36000000000000001,State payroll — SMS36000000000000001,BLS,revision,1,1,0,2,2026 M10 value: 9948.9 → 9958.1
+2026-12-19,bls_ces_SMS48000000000000001,State payroll — SMS48000000000000001,BLS,revision,1,1,0,2,2026 M10 value: 14500.5 → 14505.4
+2026-12-19,bls_laus_LASST060000000000003,State unemployment — LASST060000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-12-19,bls_laus_LASST120000000000003,State unemployment — LASST120000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-12-19,bls_laus_LASST170000000000003,State unemployment — LASST170000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-12-19,bls_laus_LASST360000000000003,State unemployment — LASST360000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
+2026-12-19,bls_laus_LASST480000000000003,State unemployment — LASST480000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"

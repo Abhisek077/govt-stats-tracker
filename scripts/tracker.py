@@ -2,8 +2,15 @@
 tracker.py — Government Statistics Vintage Tracker
 ────────────────────────────────────────────────────
 Fetches government data series from BLS, BEA, Census, CDC, EPA, HUD.
-Compares each pull against the last known vintage.
-Logs any numerical changes as revision events.
+Compares each pull against the last good vintage, record by record
+(same state, same month, same measure), and labels every change:
+
+  revision      a number already published for a record was changed
+  new_data      new records appeared, or old ones left the window we poll
+  label_change  only notes, names or formatting changed
+
+Only "revision" goes in revision_log.csv. Every change goes in change_log.csv.
+Error messages, empty replies and partial replies are never saved as data.
 """
 
 import os
@@ -21,6 +28,7 @@ from pathlib import Path
 
 DATA_DIR     = Path("data/vintages")
 DIFF_LOG     = Path("data/revision_log.csv")
+CHANGE_LOG   = Path("data/change_log.csv")
 META_FILE    = Path("data/meta.json")
 SUMMARY_FILE = Path("data/latest_summary.json")
 
@@ -46,22 +54,59 @@ SAMPLE_STATE_NAMES = [
 
 # ── Fetch helpers ─────────────────────────────────────────────────────────────
 
-def fetch_json(url, headers=None, timeout=30):
+class Failed:
+    """A fetch that gave no usable data, with the reason."""
+
+    def __init__(self, reason):
+        self.reason = redact(str(reason))[:300]
+
+
+def redact(text):
+    """Remove API keys and the EPA email, plain or URL-encoded."""
+
+    for secret in (
+        BLS_API_KEY, BEA_API_KEY, CENSUS_API_KEY,
+        EPA_AQS_EMAIL, EPA_AQS_KEY, HUD_API_TOKEN
+    ):
+        if secret:
+            text = text.replace(secret, "***")
+            text = text.replace(urllib.parse.quote(secret, safe=""), "***")
+
+    return text
+
+
+def request_json(req, timeout):
 
     try:
 
-        req = urllib.request.Request(url)
-
-        if headers:
-            for k, v in headers.items():
-                req.add_header(k, v)
-
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            return json.loads(r.read().decode("utf-8"))
+            body = r.read().decode("utf-8")
+
+        return json.loads(body)
+
+    except json.JSONDecodeError:
+        failed = Failed(f"not JSON: {' '.join(body.split())[:200]}")
+
+    except urllib.error.HTTPError as e:
+
+        # The body usually says what is wrong (bad key, bad parameter).
+        body = " ".join(e.read(2000).decode("utf-8", "replace").split())
+        failed = Failed(f"HTTP {e.code} {e.reason}: {body}")
 
     except Exception as e:
-        print(f"  [FETCH ERROR] {url[:80]}... → {e}")
-        return None
+        failed = Failed(e)
+
+    print(f"  [FETCH ERROR] {redact(req.full_url)[:80]}... → {failed.reason}")
+
+    return failed
+
+
+def fetch_json(url, headers=None, timeout=30):
+
+    return request_json(
+        urllib.request.Request(url, headers=headers or {}),
+        timeout
+    )
 
 
 def fetch_encoded(base_url, params, headers=None, timeout=30):
@@ -77,24 +122,15 @@ def fetch_encoded(base_url, params, headers=None, timeout=30):
 
 def post_json(url, payload, timeout=30):
 
-    try:
-
-        data = json.dumps(payload).encode("utf-8")
-
-        req = urllib.request.Request(
+    return request_json(
+        urllib.request.Request(
             url,
-            data=data,
-            method="POST"
-        )
-
-        req.add_header("Content-Type", "application/json")
-
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            return json.loads(r.read().decode("utf-8"))
-
-    except Exception as e:
-        print(f"  [POST ERROR] {url[:80]}... → {e}")
-        return None
+            data=json.dumps(payload).encode("utf-8"),
+            method="POST",
+            headers={"Content-Type": "application/json"}
+        ),
+        timeout
+    )
 
 
 # ── Agency-specific fetchers ──────────────────────────────────────────────────
@@ -110,17 +146,31 @@ def fetch_bls(series_ids):
     if BLS_API_KEY:
         payload["registrationkey"] = BLS_API_KEY
 
-    return post_json(
+    d = post_json(
         "https://api.bls.gov/publicAPI/v2/timeseries/data/",
         payload
     )
+
+    if isinstance(d, Failed):
+        return {sid: d for sid in series_ids}
+
+    # Every series asked for gets a result, so none can drop out unnoticed.
+    message = " ".join(d.get("message") or []) or d.get("status")
+    got = {
+        s.get("seriesID"): s.get("data")
+        for s in (d.get("Results") or {}).get("series", [])
+    }
+
+    return {
+        sid: got.get(sid) or Failed(f"BLS sent no data: {message}")
+        for sid in series_ids
+    }
 
 
 def fetch_bea(table, line, geo):
 
     if not BEA_API_KEY:
-        print("  [SKIP] BEA — no BEA_API_KEY secret set")
-        return None
+        return Failed("no BEA_API_KEY secret set")
 
     url = (
         f"https://apps.bea.gov/api/data/?UserID={BEA_API_KEY}"
@@ -133,7 +183,44 @@ def fetch_bea(table, line, geo):
         f"&ResultFormat=JSON"
     )
 
-    return fetch_json(url)
+    d = fetch_json(url)
+
+    if isinstance(d, Failed):
+        return d
+
+    # BEA reports errors with HTTP 200, and repeats the user ID and the time of
+    # the request in every reply. Keep the data rows only.
+    api = d.get("BEAAPI", {})
+    results = api.get("Results", {})
+    error = api.get("Error") or results.get("Error")
+
+    if error:
+        return Failed(f"BEA: {error.get('APIErrorDescription', error)}")
+
+    return results.get("Data") or Failed("BEA sent no data rows")
+
+
+def fetch_aqs(state, year, param="88101"):
+
+    if not (EPA_AQS_EMAIL and EPA_AQS_KEY):
+        return Failed("no EPA_AQS_EMAIL + EPA_AQS_KEY secrets set")
+
+    d = fetch_json(
+        f"https://aqs.epa.gov/data/api/annualData/byState"
+        f"?email={EPA_AQS_EMAIL}"
+        f"&key={EPA_AQS_KEY}"
+        f"&param={param}"
+        f"&bdate={year}0101"
+        f"&edate={year}1231"
+        f"&state={state}",
+        timeout=120
+    )
+
+    if isinstance(d, Failed):
+        return d
+
+    # The header repeats the email, key and time of the request.
+    return d.get("Data") or Failed(f"EPA sent no data: {d.get('Header')}")
 
 
 def fetch_census_acs(year, variables, geo):
@@ -160,9 +247,185 @@ def fetch_cdc(resource_id, params):
     )
 
 
+# ── What each feed holds ──────────────────────────────────────────────────────
+# key    : fields that say which record this is
+# values : the published numbers; a change in one of these is a revision
+# Any other field is a note, name or quality flag.
+
+RENTS = [
+    "Efficiency", "One-Bedroom", "Two-Bedroom",
+    "Three-Bedroom", "Four-Bedroom", "FMR Percentile"
+]
+
+FEEDS = {
+    "bls_": {
+        "key": ["year", "period"],
+        "values": ["value"],
+    },
+    "bea_": {
+        "key": ["Code", "GeoFips", "TimePeriod"],
+        "values": ["DataValue"],
+    },
+    "census_acs_poverty": {
+        "key": ["state"],
+        "values": ["B17001_001E", "B17001_002E"],
+    },
+    "census_acs_income": {
+        "key": ["state"],
+        "values": ["B19013_001E"],
+    },
+    "census_saipe_schdist": {
+        "key": ["YEAR", "state", "school district (unified)"],
+        "values": ["SAEPOV5_17RV_PT", "SAEPOVRAT5_17RV_PT"],
+    },
+    "census_saipe_2023": {
+        "key": ["time", "state"],
+        "values": ["SAEPOVRT0_17_PT", "SAEPOVRTALL_PT"],
+    },
+    "cdc_overdose": {
+        "key": ["state", "year", "month", "period", "indicator"],
+        "values": ["data_value", "predicted_value"],
+    },
+    "cdc_weekly_flu_pneumonia": {
+        "key": [
+            "group", "state", "year", "mmwr_week",
+            "start_date", "end_date"
+        ],
+        "values": [
+            "total_deaths", "covid_19_deaths", "influenza_deaths",
+            "pneumonia_deaths", "pneumonia_and_covid_19_deaths",
+            "pneumonia_influenza_or_covid_19_deaths",
+            "percent_of_expected_deaths"
+        ],
+    },
+    "cdc_brfss": {
+        "key": [
+            "year", "locationabbr", "questionid", "responseid",
+            "breakoutid", "data_value_type"
+        ],
+        "values": [
+            "data_value", "confidence_limit_low",
+            "confidence_limit_high", "sample_size"
+        ],
+    },
+    "epa_aqs": {
+        "key": [
+            "state_code", "county_code", "site_number", "parameter_code",
+            "poc", "year", "sample_duration_code", "pollutant_standard",
+            "metric_used", "method", "event_type"
+        ],
+        "values": [
+            "arithmetic_mean", "ninety_eighth_percentile",
+            "first_max_value", "observation_count"
+        ],
+    },
+    # Facility names and contacts. This feed holds no release amounts.
+    "epa_tri": {
+        "key": ["tri_facility_id"],
+        "values": [],
+    },
+    "hud_fmr_ca": {
+        "key": ["year", "list", "code"],
+        "values": RENTS,
+    },
+    "hud_fmr_states": {
+        "key": ["state_code"],
+        "values": [],
+    },
+}
+
+
+def feed_for(series_id):
+
+    for prefix, feed in FEEDS.items():
+        if series_id.startswith(prefix):
+            return feed
+
+    raise KeyError(f"add {series_id} to FEEDS")
+
+
+def to_records(series_id, data):
+    """Turn a reply into {record key: {field: value}}."""
+
+    if series_id.startswith("hud_fmr_ca"):
+
+        d = data.get("data", {})
+
+        rows = [
+            {**r, "year": d.get("year"), "list": part,
+             "code": r.get("fips_code") or r.get("code")}
+            for part in ("counties", "metroareas")
+            for r in d.get(part) or []
+        ]
+
+    elif data and isinstance(data[0], list):
+
+        # Census: a header row, then values. Joined replies repeat the header.
+        head = data[0]
+        rows = [dict(zip(head, r)) for r in data if r != head]
+
+    else:
+        rows = data
+
+    key = feed_for(series_id)["key"]
+    records = {}
+
+    for r in rows:
+
+        k = tuple(str(r.get(f, "")) for f in key)
+
+        # Never let two rows share a key: one would hide the other's changes.
+        n = 2
+        while k in records:
+            k = k[:len(key)] + (f"#{n}",)
+            n += 1
+
+        records[k] = r
+
+    return records
+
+
+def problem_with(series_id, data):
+    """Why this reply is not usable data, or None if it is fine."""
+
+    if isinstance(data, Failed):
+        return data.reason
+
+    if not data:
+        return "empty reply"
+
+    if isinstance(data, dict) and (
+        "BEAAPI" in data or "error" in data or "Header" in data
+    ):
+        return "an error message, not data"
+
+    records = to_records(series_id, data)
+
+    if not records:
+        return "no records in the reply"
+
+    # If the agency renames a field, matching records would silently go wrong.
+    fields = {f for r in records.values() for f in r}
+    feed = feed_for(series_id)
+    renamed = [f for f in feed["key"] + feed["values"] if f not in fields]
+
+    if renamed:
+        return f"expected fields are missing: {', '.join(renamed)}"
+
+    if series_id.startswith("census_saipe_schdist"):
+
+        got = {r.get("state") for r in records.values()}
+        missing = sorted(set(SAMPLE_STATES) - got)
+
+        if missing:
+            return f"partial reply, no data for states {', '.join(missing)}"
+
+    return None
+
+
 # ── Vintage management ────────────────────────────────────────────────────────
 
-def get_latest_vintage(series_id):
+def vintage_files(series_id):
 
     safe = (
         series_id
@@ -170,14 +433,20 @@ def get_latest_vintage(series_id):
         .replace(" ", "_")
     )
 
-    d = DATA_DIR / safe
+    return sorted((DATA_DIR / safe).glob("*.json"))
 
-    if not d.exists():
-        return None
 
-    files = sorted(d.glob("*.json"))
+def get_latest_vintage(series_id):
+    """The newest saved vintage that holds usable data."""
 
-    return json.loads(files[-1].read_text()) if files else None
+    for f in reversed(vintage_files(series_id)):
+
+        data = json.loads(f.read_text())
+
+        if problem_with(series_id, data) is None:
+            return data
+
+    return None
 
 
 def save_vintage(series_id, date, data):
@@ -208,114 +477,113 @@ def compute_hash(data):
     ).hexdigest()[:16]
 
 
-def find_diffs(old, new, prefix=""):
+def as_text(value):
+    """Text to compare by. The order of parts inside a field means nothing."""
 
-    diffs = []
+    if isinstance(value, (dict, list)):
+        return json.dumps(value, sort_keys=True)
 
-    if isinstance(old, dict) and isinstance(new, dict):
+    return str(value)
 
-        for k in sorted(set(old) | set(new)):
 
-            path = f"{prefix}.{k}" if prefix else k
+def compare(series_id, old, new):
+    """Compare two vintages record by record. None if nothing changed."""
 
-            if k not in old:
+    old = to_records(series_id, old)
+    new = to_records(series_id, new)
+    values = feed_for(series_id)["values"]
 
-                diffs.append({
-                    "path": path,
-                    "type": "added",
-                    "old": None,
-                    "new": new[k]
-                })
+    revised = []
+    labels = 0
 
-            elif k not in new:
+    for k in old:
 
-                diffs.append({
-                    "path": path,
-                    "type": "removed",
-                    "old": old[k],
-                    "new": None
-                })
+        if k not in new:
+            continue
 
+        for f in sorted(set(old[k]) | set(new[k])):
+
+            before, after = old[k].get(f), new[k].get(f)
+
+            if as_text(before) == as_text(after):
+                continue
+
+            if f in values:
+                revised.append((k, f, before, after))
             else:
-                diffs.extend(
-                    find_diffs(old[k], new[k], path)
-                )
+                labels += 1
 
-    elif isinstance(old, list) and isinstance(new, list):
+    added = [k for k in new if k not in old]
+    gone = [k for k in old if k not in new]
 
-        for i in range(max(len(old), len(new))):
-
-            path = f"{prefix}[{i}]"
-
-            if i >= len(old):
-
-                diffs.append({
-                    "path": path,
-                    "type": "added",
-                    "old": None,
-                    "new": new[i]
-                })
-
-            elif i >= len(new):
-
-                diffs.append({
-                    "path": path,
-                    "type": "removed",
-                    "old": old[i],
-                    "new": None
-                })
-
-            else:
-                diffs.extend(
-                    find_diffs(old[i], new[i], path)
-                )
-
+    if revised:
+        kind = "revision"
+        sample = "; ".join(
+            f"{' '.join(x for x in k if x).replace('T00:00:00.000', '')} "
+            f"{f}: {before} → {after}"
+            for k, f, before, after in revised[:3]
+        )
+    elif added or gone:
+        kind = "new_data"
+        sample = f"{len(added)} new records, {len(gone)} no longer listed"
+    elif labels:
+        kind = "label_change"
+        sample = f"{labels} notes or labels changed, no numbers"
     else:
+        return None
 
-        if str(old) != str(new):
-
-            diffs.append({
-                "path": prefix,
-                "type": "changed",
-                "old": old,
-                "new": new
-            })
-
-    return diffs
+    return {
+        "kind": kind,
+        "values_revised": len(revised),
+        "records_added": len(added),
+        "records_gone": len(gone),
+        "labels_changed": labels,
+        "sample": sample[:300],
+    }
 
 
-def log_revision(date, sid, name, agency, count, sample):
+CHANGE_COLUMNS = [
+    "date", "series_id", "series_name", "agency", "kind",
+    "values_revised", "records_added", "records_gone",
+    "labels_changed", "sample"
+]
 
-    exists = DIFF_LOG.exists()
+REVISION_COLUMNS = [
+    "date", "series_id", "series_name", "agency",
+    "diff_count", "sample_diff"
+]
 
-    with open(
-        DIFF_LOG,
-        "a",
-        newline="",
-        encoding="utf-8"
-    ) as f:
+
+def append_csv(path, columns, row):
+
+    exists = path.exists()
+
+    with open(path, "a", newline="", encoding="utf-8") as f:
 
         w = csv.writer(f)
 
         if not exists:
+            w.writerow(columns)
 
-            w.writerow([
-                "date",
-                "series_id",
-                "series_name",
-                "agency",
-                "diff_count",
-                "sample_diff"
-            ])
+        w.writerow([row[c] for c in columns])
 
-        w.writerow([
-            date,
-            sid,
-            name,
-            agency,
-            count,
-            sample[:300]
-        ])
+
+def log_change(date, sid, name, agency, change):
+
+    row = {
+        "date": date,
+        "series_id": sid,
+        "series_name": name,
+        "agency": agency,
+        "diff_count": change["values_revised"],
+        "sample_diff": change["sample"],
+        **change,
+    }
+
+    append_csv(CHANGE_LOG, CHANGE_COLUMNS, row)
+
+    if change["kind"] == "revision":
+        append_csv(DIFF_LOG, REVISION_COLUMNS, row)
 
 
 def process(series_id, name, agency, data, today):
@@ -329,8 +597,16 @@ def process(series_id, name, agency, data, today):
         "is_new":      False,
     }
 
-    if data is None:
+    problem = problem_with(series_id, data)
+
+    if problem:
+
         r["status"] = "fetch_failed"
+        r["reason"] = problem
+
+        # Shown as a warning on the run's page on GitHub.
+        print(f"::warning::{series_id} not saved: {problem}")
+
         return r
 
     prev = get_latest_vintage(series_id)
@@ -349,32 +625,26 @@ def process(series_id, name, agency, data, today):
 
         return r
 
-    diffs = find_diffs(prev, data)
-
-    r["diff_count"] = len(diffs)
-    r["status"] = "REVISED"
-
     save_vintage(series_id, today, data)
 
-    sample = "; ".join(
-        f"{d['path']}: {d['old']} → {d['new']}"
-        for d in diffs[:3]
+    change = compare(series_id, prev, data)
+
+    if change is None:
+
+        # Same records in a different order.
+        r["status"] = "unchanged"
+
+        return r
+
+    log_change(today, series_id, name, agency, change)
+
+    r["diff_count"] = change["values_revised"]
+
+    r["status"] = (
+        "REVISED" if change["kind"] == "revision" else change["kind"]
     )
 
-    log_revision(
-        today,
-        series_id,
-        name,
-        agency,
-        len(diffs),
-        sample
-    )
-
-    print(
-        f"  ⚠️  REVISION: "
-        f"{len(diffs)} changes — "
-        f"{sample[:120]}"
-    )
+    print(f"  {change['kind']}: {change['sample'][:120]}")
 
     return r
 
@@ -407,19 +677,15 @@ def run():
         for f in SAMPLE_STATES
     ])
 
-    if d and d.get("status") == "REQUEST_SUCCEEDED":
+    for sid, data in d.items():
 
-        for s in d.get("Results", {}).get("series", []):
-
-            sid = s.get("seriesID", "?")
-
-            results.append(process(
-                f"bls_laus_{sid}",
-                f"State unemployment — {sid}",
-                "BLS",
-                s.get("data", []),
-                today
-            ))
+        results.append(process(
+            f"bls_laus_{sid}",
+            f"State unemployment — {sid}",
+            "BLS",
+            data,
+            today
+        ))
 
     time.sleep(2)
 
@@ -432,19 +698,15 @@ def run():
         for f in SAMPLE_STATES
     ])
 
-    if d and d.get("status") == "REQUEST_SUCCEEDED":
+    for sid, data in d.items():
 
-        for s in d.get("Results", {}).get("series", []):
-
-            sid = s.get("seriesID", "?")
-
-            results.append(process(
-                f"bls_ces_{sid}",
-                f"State payroll — {sid}",
-                "BLS",
-                s.get("data", []),
-                today
-            ))
+        results.append(process(
+            f"bls_ces_{sid}",
+            f"State payroll — {sid}",
+            "BLS",
+            data,
+            today
+        ))
 
     time.sleep(2)
 
@@ -459,19 +721,15 @@ def run():
         "CUURS23ASA0"
     ])
 
-    if d and d.get("status") == "REQUEST_SUCCEEDED":
+    for sid, data in d.items():
 
-        for s in d.get("Results", {}).get("series", []):
-
-            sid = s.get("seriesID", "?")
-
-            results.append(process(
-                f"bls_cpi_{sid}",
-                f"Metro CPI — {sid}",
-                "BLS",
-                s.get("data", []),
-                today
-            ))
+        results.append(process(
+            f"bls_cpi_{sid}",
+            f"Metro CPI — {sid}",
+            "BLS",
+            data,
+            today
+        ))
 
     time.sleep(2)
 
@@ -578,7 +836,7 @@ def run():
             + _saipe_key
         )
         _data = fetch_json(_url)
-        if _data:
+        if not isinstance(_data, Failed):
             _all_districts.extend(_data)
         time.sleep(1)
 
@@ -586,7 +844,7 @@ def run():
         "census_saipe_schdist_2023",
         "SAIPE school district poverty estimates 2023",
         "Census",
-        _all_districts if _all_districts else None,
+        _all_districts,
         today
     ))
 
@@ -651,28 +909,13 @@ def run():
 
     print("\n[EPA] AQS PM2.5...")
 
-    if EPA_AQS_EMAIL and EPA_AQS_KEY:
-
-        epa_url = (
-            f"https://aqs.epa.gov/data/api/annualData/byState"
-            f"?email={EPA_AQS_EMAIL}"
-            f"&key={EPA_AQS_KEY}"
-            f"&param=88101"
-            f"&bdate=20230101"
-            f"&edate=20231231"
-            f"&state=06"
-        )
-
-        results.append(process(
-            "epa_aqs_pm25_ca",
-            "AQS PM2.5 — California",
-            "EPA",
-            fetch_json(epa_url),
-            today
-        ))
-
-    else:
-        print("  [SKIP] set EPA_AQS_EMAIL + EPA_AQS_KEY secrets")
+    results.append(process(
+        "epa_aqs_pm25_ca",
+        "AQS PM2.5 — California",
+        "EPA",
+        fetch_aqs("06", 2023),
+        today
+    ))
 
     time.sleep(2)
 
@@ -764,9 +1007,15 @@ def run():
         if r["status"] == "unchanged"
     ]
 
+    updated = [
+        r for r in results
+        if r["status"] in ("new_data", "label_change")
+    ]
+
     print(f"  Polled    : {len(results)}")
     print(f"  New       : {len(new_)}")
     print(f"  Unchanged : {len(unchanged)}")
+    print(f"  Updated   : {len(updated)}")
     print(f"  REVISED ⚠️ : {len(revised)}")
     print(f"  Failed    : {len(failed)}")
 
@@ -775,6 +1024,7 @@ def run():
         "total": len(results),
         "new": len(new_),
         "unchanged": len(unchanged),
+        "updated": len(updated),
         "revised": len(revised),
         "failed": len(failed),
         "revisions": [

@@ -32,7 +32,7 @@
 
   .agency-row{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #f5f5f4}
   .agency-name{font-weight:600;width:60px;font-size:13px}
-  .agency-stats{display:flex;gap:12px;font-size:12px;width:180px}
+  .agency-stats{display:flex;gap:12px;font-size:12px;width:240px}
   .a-total{color:var(--muted)}
   .a-rev{font-weight:600}
   .agency-bar{flex:1;height:6px;background:#f5f5f4;border-radius:3px;overflow:hidden}
@@ -68,7 +68,7 @@
   <div class="stats">
     <div class="stat"><div class="stat-val">230</div><div class="stat-label">Days running</div></div>
     <div class="stat"><div class="stat-val">241</div><div class="stat-label">Total polls</div></div>
-    <div class="stat"><div class="stat-val warn">201</div><div class="stat-label">Revisions caught</div></div>
+    <div class="stat"><div class="stat-val warn">76</div><div class="stat-label">Revisions caught</div></div>
     <div class="stat"><div class="stat-val">35</div><div class="stat-label">Series tracked</div></div>
   </div>
 
@@ -79,6 +79,7 @@
           <div class="agency-name">BEA</div>
           <div class="agency-stats">
             <span class="a-total">10 series</span>
+            <span class="a-total">10 no data</span>
             <span class="a-rev" style="color:#64748b">0 revised</span>
           </div>
           <div class="agency-bar"><div class="agency-bar-fill" style="width:0%"></div></div>
@@ -87,6 +88,7 @@
           <div class="agency-name">BLS</div>
           <div class="agency-stats">
             <span class="a-total">14 series</span>
+            <span class="a-total"></span>
             <span class="a-rev" style="color:#64748b">0 revised</span>
           </div>
           <div class="agency-bar"><div class="agency-bar-fill" style="width:0%"></div></div>
@@ -95,6 +97,7 @@
           <div class="agency-name">CDC</div>
           <div class="agency-stats">
             <span class="a-total">3 series</span>
+            <span class="a-total"></span>
             <span class="a-rev" style="color:#64748b">0 revised</span>
           </div>
           <div class="agency-bar"><div class="agency-bar-fill" style="width:0%"></div></div>
@@ -103,6 +106,7 @@
           <div class="agency-name">Census</div>
           <div class="agency-stats">
             <span class="a-total">4 series</span>
+            <span class="a-total"></span>
             <span class="a-rev" style="color:#64748b">0 revised</span>
           </div>
           <div class="agency-bar"><div class="agency-bar-fill" style="width:0%"></div></div>
@@ -111,6 +115,7 @@
           <div class="agency-name">EPA</div>
           <div class="agency-stats">
             <span class="a-total">2 series</span>
+            <span class="a-total">1 no data</span>
             <span class="a-rev" style="color:#64748b">0 revised</span>
           </div>
           <div class="agency-bar"><div class="agency-bar-fill" style="width:0%"></div></div>
@@ -119,10 +124,77 @@
           <div class="agency-name">HUD</div>
           <div class="agency-stats">
             <span class="a-total">2 series</span>
+            <span class="a-total"></span>
             <span class="a-rev" style="color:#64748b">0 revised</span>
           </div>
           <div class="agency-bar"><div class="agency-bar-fill" style="width:0%"></div></div>
         </div>
+  </div>
+
+
+  <div class="section">
+    <div class="section-title">No data in the latest poll</div>
+    <div style="overflow-x:auto">
+      <table>
+        <thead><tr><th>Agency</th><th>Series</th><th>Reason</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="agency-badge">BEA</span></td>
+          <td>State GDP — California</td>
+          <td class="td-sample">BEA: This UserId is not active. Please activate it and try again.</td>
+        </tr>
+        <tr>
+          <td><span class="agency-badge">BEA</span></td>
+          <td>Personal income — California</td>
+          <td class="td-sample">BEA: This UserId is not active. Please activate it and try again.</td>
+        </tr>
+        <tr>
+          <td><span class="agency-badge">BEA</span></td>
+          <td>State GDP — New York</td>
+          <td class="td-sample">BEA: This UserId is not active. Please activate it and try again.</td>
+        </tr>
+        <tr>
+          <td><span class="agency-badge">BEA</span></td>
+          <td>Personal income — New York</td>
+          <td class="td-sample">BEA: This UserId is not active. Please activate it and try again.</td>
+        </tr>
+        <tr>
+          <td><span class="agency-badge">BEA</span></td>
+          <td>State GDP — Texas</td>
+          <td class="td-sample">BEA: This UserId is not active. Please activate it and try again.</td>
+        </tr>
+        <tr>
+          <td><span class="agency-badge">BEA</span></td>
+          <td>Personal income — Texas</td>
+          <td class="td-sample">BEA: This UserId is not active. Please activate it and try again.</td>
+        </tr>
+        <tr>
+          <td><span class="agency-badge">BEA</span></td>
+          <td>State GDP — Illinois</td>
+          <td class="td-sample">BEA: This UserId is not active. Please activate it and try again.</td>
+        </tr>
+        <tr>
+          <td><span class="agency-badge">BEA</span></td>
+          <td>Personal income — Illinois</td>
+          <td class="td-sample">BEA: This UserId is not active. Please activate it and try again.</td>
+        </tr>
+        <tr>
+          <td><span class="agency-badge">BEA</span></td>
+          <td>State GDP — Florida</td>
+          <td class="td-sample">BEA: This UserId is not active. Please activate it and try again.</td>
+        </tr>
+        <tr>
+          <td><span class="agency-badge">BEA</span></td>
+          <td>Personal income — Florida</td>
+          <td class="td-sample">BEA: This UserId is not active. Please activate it and try again.</td>
+        </tr>
+        <tr>
+          <td><span class="agency-badge">EPA</span></td>
+          <td>AQS PM2.5 — California</td>
+          <td class="td-sample">HTTP 400 Bad Request</td>
+        </tr></tbody>
+      </table>
+    </div>
   </div>
 
   <div class="section">
@@ -134,142 +206,142 @@
         <tr>
           <td class="td-mono">2026-12-19</td>
           <td><span class="agency-badge">BLS</span></td>
-          <td>State payroll — SMS12000000000000001</td>
-          <td class="td-mono td-rev">68</td>
-          <td class="td-sample">[0].period: M10 → M11; [0].periodName: October → November; [0].value: 10043.2 → 10051.3</td>
-        </tr>
-        <tr>
-          <td class="td-mono">2026-12-19</td>
-          <td><span class="agency-badge">BLS</span></td>
-          <td>State payroll — SMS17000000000000001</td>
-          <td class="td-mono td-rev">68</td>
-          <td class="td-sample">[0].period: M10 → M11; [0].periodName: October → November; [0].value: 6179.0 → 6182.1</td>
-        </tr>
-        <tr>
-          <td class="td-mono">2026-12-19</td>
-          <td><span class="agency-badge">BLS</span></td>
           <td>State payroll — SMS48000000000000001</td>
-          <td class="td-mono td-rev">68</td>
-          <td class="td-sample">[0].period: M10 → M11; [0].periodName: October → November; [0].value: 14500.5 → 14524.9</td>
+          <td class="td-mono td-rev">1</td>
+          <td class="td-sample">2026 M10 value: 14500.5 → 14505.4</td>
         </tr>
         <tr>
           <td class="td-mono">2026-12-19</td>
           <td><span class="agency-badge">BLS</span></td>
           <td>State payroll — SMS36000000000000001</td>
-          <td class="td-mono td-rev">68</td>
-          <td class="td-sample">[0].period: M10 → M11; [0].periodName: October → November; [0].value: 9948.9 → 9947.8</td>
+          <td class="td-mono td-rev">1</td>
+          <td class="td-sample">2026 M10 value: 9948.9 → 9958.1</td>
+        </tr>
+        <tr>
+          <td class="td-mono">2026-12-19</td>
+          <td><span class="agency-badge">BLS</span></td>
+          <td>State payroll — SMS17000000000000001</td>
+          <td class="td-mono td-rev">1</td>
+          <td class="td-sample">2026 M10 value: 6179.0 → 6180.1</td>
+        </tr>
+        <tr>
+          <td class="td-mono">2026-12-19</td>
+          <td><span class="agency-badge">BLS</span></td>
+          <td>State payroll — SMS12000000000000001</td>
+          <td class="td-mono td-rev">1</td>
+          <td class="td-sample">2026 M10 value: 10043.2 → 10046.7</td>
         </tr>
         <tr>
           <td class="td-mono">2026-12-19</td>
           <td><span class="agency-badge">BLS</span></td>
           <td>State payroll — SMS06000000000000001</td>
-          <td class="td-mono td-rev">67</td>
-          <td class="td-sample">[0].period: M10 → M11; [0].periodName: October → November; [0].value: 18211.2 → 18226.5</td>
-        </tr>
-        <tr>
-          <td class="td-mono">2026-12-19</td>
-          <td><span class="agency-badge">BLS</span></td>
-          <td>State unemployment — LASST120000000000003</td>
-          <td class="td-mono td-rev">68</td>
-          <td class="td-sample">[0].period: M10 → M11; [0].periodName: October → November; [0].value: 4.3 → 4.1</td>
-        </tr>
-        <tr>
-          <td class="td-mono">2026-12-19</td>
-          <td><span class="agency-badge">BLS</span></td>
-          <td>State unemployment — LASST170000000000003</td>
-          <td class="td-mono td-rev">65</td>
-          <td class="td-sample">[0].period: M10 → M11; [0].periodName: October → November; [0].value: 4.5 → 4.3</td>
-        </tr>
-        <tr>
-          <td class="td-mono">2026-12-19</td>
-          <td><span class="agency-badge">BLS</span></td>
-          <td>State unemployment — LASST480000000000003</td>
-          <td class="td-mono td-rev">58</td>
-          <td class="td-sample">[0].period: M10 → M11; [0].periodName: October → November; [0].value: 4.4 → 4.3</td>
-        </tr>
-        <tr>
-          <td class="td-mono">2026-12-19</td>
-          <td><span class="agency-badge">BLS</span></td>
-          <td>State unemployment — LASST360000000000003</td>
-          <td class="td-mono td-rev">61</td>
-          <td class="td-sample">[0].period: M10 → M11; [0].periodName: October → November; [0].value: 4.2 → 4.1</td>
-        </tr>
-        <tr>
-          <td class="td-mono">2026-12-19</td>
-          <td><span class="agency-badge">BLS</span></td>
-          <td>State unemployment — LASST060000000000003</td>
-          <td class="td-mono td-rev">58</td>
-          <td class="td-sample">[0].period: M10 → M11; [0].periodName: October → November; [1].period: M09 → M10</td>
+          <td class="td-mono td-rev">1</td>
+          <td class="td-sample">2026 M10 value: 18211.2 → 18205.0</td>
         </tr>
         <tr>
           <td class="td-mono">2026-12-18</td>
           <td><span class="agency-badge">CDC</span></td>
           <td>Weekly flu/pneumonia/COVID deaths by state</td>
-          <td class="td-mono td-rev">17712</td>
-          <td class="td-sample">[0].data_as_of: 2026-12-10T00:00:00.000 → 2026-12-17T00:00:00.000; [1].data_as_of: 2026-12-10T00:00:00.000 → 2026-12-17T</td>
+          <td class="td-mono td-rev">292</td>
+          <td class="td-sample">By Week United States 2025/2026 53 2025-12-28 2026-01-03 total_deaths: 64979 → 64980; By Week United States 2026 1 2026-</td>
         </tr>
         <tr>
           <td class="td-mono">2026-12-16</td>
           <td><span class="agency-badge">CDC</span></td>
           <td>Provisional drug overdose deaths</td>
-          <td class="td-mono td-rev">33696</td>
-          <td class="td-sample">[0].data_value: 51285 → 166; [0].indicator: Number of Deaths → Natural & semi-synthetic opioids, incl. methadone (T40.2,</td>
-        </tr>
-        <tr>
-          <td class="td-mono">2026-12-12</td>
-          <td><span class="agency-badge">EPA</span></td>
-          <td>TRI toxic releases — CA 2022</td>
-          <td class="td-mono td-rev">15</td>
-          <td class="td-sample">[3].asgn_public_contact: CHRISTIAN GONZALEZ → CAROLYN RUCH; [3].asgn_public_contact_email: CHRISTIAN.GONZALEZ@FENNERPPD.</td>
+          <td class="td-mono td-rev">2573</td>
+          <td class="td-sample">KY 2026 May 12 month-ending Number of Deaths data_value: 51285 → 51298; WA 2026 May 12 month-ending Cocaine (T40.5) pred</td>
         </tr>
         <tr>
           <td class="td-mono">2026-12-10</td>
           <td><span class="agency-badge">CDC</span></td>
           <td>Weekly flu/pneumonia/COVID deaths by state</td>
-          <td class="td-mono td-rev">17749</td>
-          <td class="td-sample">[0].data_as_of: 2026-12-03T00:00:00.000 → 2026-12-10T00:00:00.000; [1].data_as_of: 2026-12-03T00:00:00.000 → 2026-12-10T</td>
-        </tr>
-        <tr>
-          <td class="td-mono">2026-12-10</td>
-          <td><span class="agency-badge">BLS</span></td>
-          <td>Metro CPI — CUURS23ASA0</td>
-          <td class="td-mono td-rev">72</td>
-          <td class="td-sample">[0].period: M10 → M11; [0].periodName: October → November; [0].value: 314.384 → 312.832</td>
-        </tr>
-        <tr>
-          <td class="td-mono">2026-12-10</td>
-          <td><span class="agency-badge">BLS</span></td>
-          <td>Metro CPI — CUURS35ASA0</td>
-          <td class="td-mono td-rev">35</td>
-          <td class="td-sample">[0].period: M09 → M11; [0].periodName: September → November; [0].value: 338.730 → 340.121</td>
-        </tr>
-        <tr>
-          <td class="td-mono">2026-12-10</td>
-          <td><span class="agency-badge">BLS</span></td>
-          <td>Metro CPI — CUURS12ASA0</td>
-          <td class="td-mono td-rev">72</td>
-          <td class="td-sample">[0].period: M10 → M11; [0].periodName: October → November; [0].value: 366.054 → 365.629</td>
-        </tr>
-        <tr>
-          <td class="td-mono">2026-12-10</td>
-          <td><span class="agency-badge">BLS</span></td>
-          <td>Metro CPI — CUURS49ASA0</td>
-          <td class="td-mono td-rev">72</td>
-          <td class="td-sample">[0].period: M10 → M11; [0].periodName: October → November; [0].value: 360.965 → 358.630</td>
+          <td class="td-mono td-rev">311</td>
+          <td class="td-sample">By Week United States 2025 2 2025-01-05 2025-01-11 pneumonia_deaths: 4683 → 4684; By Week United States 2025 2 2025-01-0</td>
         </tr>
         <tr>
           <td class="td-mono">2026-12-04</td>
           <td><span class="agency-badge">CDC</span></td>
           <td>Weekly flu/pneumonia/COVID deaths by state</td>
-          <td class="td-mono td-rev">17733</td>
-          <td class="td-sample">[0].data_as_of: 2026-11-25T00:00:00.000 → 2026-12-03T00:00:00.000; [1].data_as_of: 2026-11-25T00:00:00.000 → 2026-12-03T</td>
+          <td class="td-mono td-rev">268</td>
+          <td class="td-sample">By Week United States 2025 49 2025-11-30 2025-12-06 pneumonia_deaths: 3346 → 3347; By Week United States 2025 49 2025-11</td>
         </tr>
         <tr>
-          <td class="td-mono">2026-11-30</td>
-          <td><span class="agency-badge">HUD</span></td>
-          <td>Fair Market Rents — California detail</td>
-          <td class="td-mono td-rev">88</td>
-          <td class="td-sample">data.counties[0].statecode: ca → CA; data.counties[1].statecode: ca → CA; data.counties[2].statecode: ca → CA</td>
+          <td class="td-mono">2026-11-25</td>
+          <td><span class="agency-badge">CDC</span></td>
+          <td>Weekly flu/pneumonia/COVID deaths by state</td>
+          <td class="td-mono td-rev">283</td>
+          <td class="td-sample">By Week United States 2025 50 2025-12-07 2025-12-13 covid_19_deaths: 245 → 246; By Week United States 2025 50 2025-12-07</td>
+        </tr>
+        <tr>
+          <td class="td-mono">2026-11-20</td>
+          <td><span class="agency-badge">CDC</span></td>
+          <td>Weekly flu/pneumonia/COVID deaths by state</td>
+          <td class="td-mono td-rev">311</td>
+          <td class="td-sample">By Week United States 2025 4 2025-01-19 2025-01-25 pneumonia_deaths: 4768 → 4767; By Week United States 2025 4 2025-01-1</td>
+        </tr>
+        <tr>
+          <td class="td-mono">2026-11-20</td>
+          <td><span class="agency-badge">BLS</span></td>
+          <td>State payroll — SMS48000000000000001</td>
+          <td class="td-mono td-rev">1</td>
+          <td class="td-sample">2026 M09 value: 14461.3 → 14469.9</td>
+        </tr>
+        <tr>
+          <td class="td-mono">2026-11-20</td>
+          <td><span class="agency-badge">BLS</span></td>
+          <td>State payroll — SMS36000000000000001</td>
+          <td class="td-mono td-rev">1</td>
+          <td class="td-sample">2026 M09 value: 9970.4 → 9955.5</td>
+        </tr>
+        <tr>
+          <td class="td-mono">2026-11-20</td>
+          <td><span class="agency-badge">BLS</span></td>
+          <td>State payroll — SMS17000000000000001</td>
+          <td class="td-mono td-rev">1</td>
+          <td class="td-sample">2026 M09 value: 6164.5 → 6167.3</td>
+        </tr>
+        <tr>
+          <td class="td-mono">2026-11-20</td>
+          <td><span class="agency-badge">BLS</span></td>
+          <td>State payroll — SMS12000000000000001</td>
+          <td class="td-mono td-rev">1</td>
+          <td class="td-sample">2026 M09 value: 10045.4 → 10035.2</td>
+        </tr>
+        <tr>
+          <td class="td-mono">2026-11-20</td>
+          <td><span class="agency-badge">BLS</span></td>
+          <td>State payroll — SMS06000000000000001</td>
+          <td class="td-mono td-rev">1</td>
+          <td class="td-sample">2026 M09 value: 18151.6 → 18164.1</td>
+        </tr>
+        <tr>
+          <td class="td-mono">2026-11-13</td>
+          <td><span class="agency-badge">CDC</span></td>
+          <td>Weekly flu/pneumonia/COVID deaths by state</td>
+          <td class="td-mono td-rev">290</td>
+          <td class="td-sample">By Week United States 2025 10 2025-03-02 2025-03-08 pneumonia_deaths: 4281 → 4280; By Week United States 2025 10 2025-03</td>
+        </tr>
+        <tr>
+          <td class="td-mono">2026-11-10</td>
+          <td><span class="agency-badge">CDC</span></td>
+          <td>Provisional drug overdose deaths</td>
+          <td class="td-mono td-rev">1941</td>
+          <td class="td-sample">VT 2026 May 12 month-ending Number of Deaths data_value: 6345 → 6347; NJ 2026 May 12 month-ending Natural &amp; semi-synthet</td>
+        </tr>
+        <tr>
+          <td class="td-mono">2026-11-06</td>
+          <td><span class="agency-badge">CDC</span></td>
+          <td>Weekly flu/pneumonia/COVID deaths by state</td>
+          <td class="td-mono td-rev">312</td>
+          <td class="td-sample">By Week United States 2024/2025 1 2024-12-29 2025-01-04 pneumonia_deaths: 4405 → 4404; By Week United States 2024/2025 1</td>
+        </tr>
+        <tr>
+          <td class="td-mono">2026-10-29</td>
+          <td><span class="agency-badge">CDC</span></td>
+          <td>Weekly flu/pneumonia/COVID deaths by state</td>
+          <td class="td-mono td-rev">275</td>
+          <td class="td-sample">By Week United States 2025/2026 53 2025-12-28 2026-01-03 influenza_deaths: 1192 → 1194; By Week United States 2025/2026 </td>
         </tr></tbody>
       </table>
     </div>
@@ -279,6 +351,7 @@
     <div class="footer-note">
       This dataset preserves the exact values published by US federal agencies at each polling date.
       When agencies silently revise historical figures, the revision is logged with before/after values.
+      New months and wording changes are kept in data/change_log.csv and not counted as revisions.
       All data is from public government APIs. Not affiliated with any federal agency.<br><br>
       <strong>Why this matters:</strong> Silent revisions to government statistics shift federal funding allocations,
       change policy conclusions, and alter historical narratives — but are not systematically recorded anywhere.

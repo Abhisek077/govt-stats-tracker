@@ -56,9 +56,12 @@ Daily at 2 AM ET (GitHub Actions cron)
     ↓
 Poll all 20 series via their public JSON APIs
     ↓
-Compare each response against the last saved vintage (SHA-256 hash)
+Reject errors, empty replies and partial replies
     ↓
-If changed → compute field-level diff → log to revision_log.csv
+Compare each response against the last good vintage, record by record
+    ↓
+If a published number changed → log to revision_log.csv
+If anything changed → log to change_log.csv with its kind
     ↓
 Save new vintage snapshot (data/vintages/{series}/{date}.json)
     ↓
@@ -67,7 +70,7 @@ Regenerate public dashboard (docs/index.html)
 Commit everything back to repo
 ```
 
-Every vintage is preserved forever in git history. The revision log is append-only.
+Every vintage is preserved forever in git history.
 
 ---
 
@@ -104,6 +107,7 @@ Every vintage is preserved forever in git history. The revision log is append-on
 ├── scripts/
 │   ├── tracker.py               # Core: fetch, diff, log
 │   ├── generate_dashboard.py    # Builds public HTML dashboard
+│   ├── recount.py               # Rebuilds both logs from saved vintages
 │   └── rescue_food_insecurity.py # One-time data rescue
 ├── data/
 │   ├── vintages/                # Every snapshot, organized by series/date
@@ -112,7 +116,8 @@ Every vintage is preserved forever in git history. The revision log is append-on
 │   │   │   ├── 2026-05-09.json
 │   │   │   └── ...
 │   │   └── ...
-│   ├── revision_log.csv         # Append-only log of all detected revisions
+│   ├── revision_log.csv         # Published numbers that were changed
+│   ├── change_log.csv           # Every change, including new months and labels
 │   ├── meta.json                # Run counts, start date
 │   ├── latest_summary.json      # Most recent poll results
 │   └── rescued/                 # One-time data rescue archives
@@ -122,10 +127,18 @@ Every vintage is preserved forever in git history. The revision log is append-on
 
 ---
 
+## Correction, 24 December 2026
+
+Until this date the log claimed 201 revisions. A recount from the saved vintages found **76**. The other 125 were new months being added (69), notes, labels or contact details changing (42), empty or partial replies and the recovery after them (12), and yearly rollovers of the data window (2). The old comparison matched records by their position in the list, so one new month looked like dozens of changes. Both logs have been rebuilt with `scripts/recount.py`; the original log is in git history.
+
+The 10 BEA files saved on 8 May 2026 held an error message, not data, and have been removed. No state GDP, personal income or EPA air-quality data has been collected so far. Feeds that return no data are now listed on the dashboard with the reason.
+
+---
+
 ## Methodology
 
 - **Polling frequency:** Daily for CDC provisional series (weekly revisions); daily for all others (catches revision windows)
-- **Comparison method:** SHA-256 hash of canonicalized JSON for fast unchanged detection; recursive field-level diff for changed data
+- **Comparison method:** SHA-256 hash of canonicalized JSON for fast unchanged detection; changed data is matched record by record (same place, same period, same measure). A change counts as a revision only if a number already published for a record is different
 - **Vintage preservation:** Every snapshot is saved as a dated JSON file. Git history provides an additional layer of provenance
 - **Instrument stability:** The tracker script is a fixed instrument. Changes to the polling logic are documented in commit messages. The data format is schema-stable by design — we never retroactively change how we store vintages
 

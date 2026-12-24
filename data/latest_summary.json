@@ -2,9 +2,9 @@
   "date": "2026-12-24",
   "total": 35,
   "new": 0,
-  "unchanged": 34,
+  "unchanged": 24,
   "revised": 0,
-  "failed": 1,
+  "failed": 11,
   "revisions": [],
   "results": [
     {
@@ -123,81 +123,91 @@
       "series_id": "bea_sgdp_06",
       "series_name": "State GDP \u2014 California",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
-      "is_new": false
+      "is_new": false,
+      "reason": "BEA: This UserId is not active. Please activate it and try again."
     },
     {
       "series_id": "bea_pinc_06",
       "series_name": "Personal income \u2014 California",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
-      "is_new": false
+      "is_new": false,
+      "reason": "BEA: This UserId is not active. Please activate it and try again."
     },
     {
       "series_id": "bea_sgdp_36",
       "series_name": "State GDP \u2014 New York",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
-      "is_new": false
+      "is_new": false,
+      "reason": "BEA: This UserId is not active. Please activate it and try again."
     },
     {
       "series_id": "bea_pinc_36",
       "series_name": "Personal income \u2014 New York",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
-      "is_new": false
+      "is_new": false,
+      "reason": "BEA: This UserId is not active. Please activate it and try again."
     },
     {
       "series_id": "bea_sgdp_48",
       "series_name": "State GDP \u2014 Texas",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
-      "is_new": false
+      "is_new": false,
+      "reason": "BEA: This UserId is not active. Please activate it and try again."
     },
     {
       "series_id": "bea_pinc_48",
       "series_name": "Personal income \u2014 Texas",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
-      "is_new": false
+      "is_new": false,
+      "reason": "BEA: This UserId is not active. Please activate it and try again."
     },
     {
       "series_id": "bea_sgdp_17",
       "series_name": "State GDP \u2014 Illinois",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
-      "is_new": false
+      "is_new": false,
+      "reason": "BEA: This UserId is not active. Please activate it and try again."
     },
     {
       "series_id": "bea_pinc_17",
       "series_name": "Personal income \u2014 Illinois",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
-      "is_new": false
+      "is_new": false,
+      "reason": "BEA: This UserId is not active. Please activate it and try again."
     },
     {
       "series_id": "bea_sgdp_12",
       "series_name": "State GDP \u2014 Florida",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
-      "is_new": false
+      "is_new": false,
+      "reason": "BEA: This UserId is not active. Please activate it and try again."
     },
     {
       "series_id": "bea_pinc_12",
       "series_name": "Personal income \u2014 Florida",
       "agency": "BEA",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
-      "is_new": false
+      "is_new": false,
+      "reason": "BEA: This UserId is not active. Please activate it and try again."
     },
     {
       "series_id": "census_acs_poverty_2023",
@@ -261,7 +271,8 @@
       "agency": "EPA",
       "status": "fetch_failed",
       "diff_count": 0,
-      "is_new": false
+      "is_new": false,
+      "reason": "HTTP 400 Bad Request"
     },
     {
       "series_id": "epa_tri_ca_2022",
