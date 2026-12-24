@@ -131,7 +131,7 @@ Every vintage is preserved forever in git history.
 
 Until this date the log claimed 201 revisions. A recount from the saved vintages found **76**. The other 125 were new months being added (69), notes, labels or contact details changing (42), empty or partial replies and the recovery after them (12), and yearly rollovers of the data window (2). The old comparison matched records by their position in the list, so one new month looked like dozens of changes. Both logs have been rebuilt with `scripts/recount.py`; the original log is in git history.
 
-The 10 BEA files saved on 8 May 2026 held an error message, not data, and have been removed. No state GDP, personal income or EPA air-quality data has been collected so far. Feeds that return no data are now listed on the dashboard with the reason.
+The 10 BEA files saved on 8 May 2026 held an error message, not data, and have been removed. State GDP, personal income and EPA air-quality data were first collected on 24 December 2026, so there are no earlier vintages of those 11 series. Feeds that return no data are now listed on the dashboard with the reason.
 
 ---
 
