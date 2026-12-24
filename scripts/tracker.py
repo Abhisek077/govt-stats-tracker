@@ -75,7 +75,8 @@ def redact(text):
     return text
 
 
-def request_json(req, timeout):
+def request_json(req, timeout, waits=(3, 6, 12, 24)):
+    """Fetch JSON. waits: seconds before each new try if the server is busy."""
 
     try:
 
@@ -88,6 +89,11 @@ def request_json(req, timeout):
         failed = Failed(f"not JSON: {' '.join(body.split())[:200]}")
 
     except urllib.error.HTTPError as e:
+
+        # BEA often answers 503 and then works a few seconds later.
+        if e.code in (500, 502, 503, 504) and waits:
+            time.sleep(waits[0])
+            return request_json(req, timeout, waits[1:])
 
         # The body usually says what is wrong (bad key, bad parameter).
         body = " ".join(e.read(2000).decode("utf-8", "replace").split())

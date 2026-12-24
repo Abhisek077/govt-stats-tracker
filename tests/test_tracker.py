@@ -165,6 +165,21 @@ class BadReplies(unittest.TestCase):
         with mock.patch("urllib.request.urlopen", lambda *a, **k: io.BytesIO(b"<title>Missing Key</title>")):
             self.assertIn("Missing Key", t.fetch_json("https://x").reason)
 
+    def test_busy_server_is_tried_again_but_a_bad_key_is_not(self):
+        for code, tries, works in ((503, 3, True), (503, 9, False), (400, 9, False)):
+            calls = []
+
+            def urlopen(req, timeout):
+                calls.append(1)
+                if len(calls) < tries:
+                    raise urllib.error.HTTPError("https://x", code, "no", {}, io.BytesIO(b"no"))
+                return io.BytesIO(b"[1]")
+
+            with mock.patch("urllib.request.urlopen", urlopen), mock.patch("time.sleep"):
+                got = t.fetch_json("https://x")
+            self.assertEqual(works, got == [1])
+            self.assertEqual({503: min(tries, 5), 400: 1}[code], len(calls))
+
     def test_refused_bls_request_marks_every_series_failed(self):
         with Replies({"status": "REQUEST_NOT_PROCESSED", "message": ["daily limit"], "Results": {}}):
             got = t.fetch_bls(["A", "B"])
