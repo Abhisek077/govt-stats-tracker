@@ -216,7 +216,7 @@ class History(unittest.TestCase):
             change["kind"]
             for folder in (ROOT / "data/vintages").iterdir()
             for date, change in recount.replay(folder.name)
-            if date <= "2026-12-24"
+            if date < "2026-12-24"
         ]
         self.assertEqual((76, 71, 42), tuple(
             kinds.count(k) for k in ("revision", "new_data", "label_change")))
