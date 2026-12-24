@@ -136,7 +136,7 @@
       "status": "fetch_failed",
       "diff_count": 0,
       "is_new": false,
-      "reason": "HTTP 503 Service Unavailable: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\"\"http://www.w3.org/TR/html4/strict.dtd\"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV=\"Content-Type\" Content=\"text/html; charset=us-ascii\"></HEAD> <BODY><h2>Service Unavailable</h2> <hr><p>HTTP Error 50"
+      "reason": "BEA: This UserId is not active. Please activate it and try again."
     },
     {
       "series_id": "bea_sgdp_36",
@@ -145,7 +145,7 @@
       "status": "fetch_failed",
       "diff_count": 0,
       "is_new": false,
-      "reason": "BEA: This UserId is not active. Please activate it and try again."
+      "reason": "HTTP 503 Service Unavailable: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\"\"http://www.w3.org/TR/html4/strict.dtd\"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV=\"Content-Type\" Content=\"text/html; charset=us-ascii\"></HEAD> <BODY><h2>Service Unavailable</h2> <hr><p>HTTP Error 50"
     },
     {
       "series_id": "bea_pinc_36",
@@ -172,7 +172,7 @@
       "status": "fetch_failed",
       "diff_count": 0,
       "is_new": false,
-      "reason": "BEA: This UserId is not active. Please activate it and try again."
+      "reason": "HTTP 503 Service Unavailable: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\"\"http://www.w3.org/TR/html4/strict.dtd\"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV=\"Content-Type\" Content=\"text/html; charset=us-ascii\"></HEAD> <BODY><h2>Service Unavailable</h2> <hr><p>HTTP Error 50"
     },
     {
       "series_id": "bea_sgdp_17",
@@ -190,7 +190,7 @@
       "status": "fetch_failed",
       "diff_count": 0,
       "is_new": false,
-      "reason": "BEA: This UserId is not active. Please activate it and try again."
+      "reason": "HTTP 503 Service Unavailable: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\"\"http://www.w3.org/TR/html4/strict.dtd\"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV=\"Content-Type\" Content=\"text/html; charset=us-ascii\"></HEAD> <BODY><h2>Service Unavailable</h2> <hr><p>HTTP Error 50"
     },
     {
       "series_id": "bea_sgdp_12",
@@ -273,7 +273,7 @@
       "status": "fetch_failed",
       "diff_count": 0,
       "is_new": false,
-      "reason": "HTTP 400 Bad Request: { \"Header\": [ { \"status\": \"Failed\", \"request_time\": \"2026-12-24T17:49:30.354-05:00\", \"url\": \"https://aqs.epa.gov/data/api/annualData/byState?email=***&key=***&param=88101&bdate=20230101&edate=20231231&state=06\", \"error\": [ \"Email and/or key are invalid.\" ] } ] }"
+      "reason": "HTTP 400 Bad Request: { \"Header\": [ { \"status\": \"Failed\", \"request_time\": \"2026-12-24T17:50:43.417-05:00\", \"url\": \"https://aqs.epa.gov/data/api/annualData/byState?email=***&key=***&param=88101&bdate=20230101&edate=20231231&state=06\", \"error\": [ \"Email and/or key are invalid.\" ] } ] }"
     },
     {
       "series_id": "epa_tri_ca_2022",
