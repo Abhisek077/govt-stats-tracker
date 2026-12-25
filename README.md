@@ -35,7 +35,7 @@ This project fills that gap with a $0-cost automated system that runs daily on G
 | **Census** | SAIPE school-district child poverty | 1 | Unified districts in 5 states, 2023 |
 | **CDC** | Provisional drug overdose deaths | 1 | All states, 5,000 rows from the two most recent years |
 | **CDC** | COVID-19, flu and pneumonia deaths | 1 | The full table: all states, by week, month, year and total |
-| **CDC** | BRFSS behavioral risk estimates | 1 | 5,000 rows of the most recent year, which covers only a few states |
+| **CDC** | BRFSS behavioral risk estimates | 1 | All states, results for all adults, 2021 onward (not the splits by age, sex, race, income and education) |
 | **EPA** | AQS PM2.5 annual summary | 1 | California monitors, 2023 |
 | **EPA** | TRI facilities | 1 | About 100 California facilities: names and contacts, not release amounts |
 | **HUD** | Fair Market Rents | 1 | California counties and metro areas |
@@ -135,6 +135,8 @@ Until this date the log claimed 201 revisions. A recount from the saved vintages
 The 10 BEA files saved on 8 May 2026 held an error message, not data, and have been removed. State GDP, personal income and EPA air-quality data were first collected on 24 December 2026, so there are no earlier vintages of those 11 series. Feeds that return no data are now listed on the dashboard with the reason.
 
 Until this date the CDC COVID-19, flu and pneumonia feed read only the first 2,000 rows of its table: weekly figures for the United States and five states (Alabama, Alaska, Arizona, Arkansas and California). It now reads the whole table. Revisions to the other rows before then were not captured.
+
+Until 25 December 2026 the BRFSS feed read only the first 5,000 rows it was sent, at times covering just Wisconsin and Wyoming. It now reads the results for all adults in every state. On the same date the comparison stopped counting a number resent with rounding noise (68.9 as 68.89999999999999) as changed. This lowered the counts inside four entries; the total of 76 did not change.
 
 This README also listed series that were never collected (QCEW, county population estimates, homeless counts, and industry or county detail). Those have been removed.
 

@@ -65,6 +65,12 @@ class Comparison(unittest.TestCase):
         self.assertEqual(("revision", 1), (change["kind"], change["values_revised"]))
         self.assertIn("M03 value: 5.1 → 5.2", change["sample"])
 
+    def test_rounding_noise_is_not_a_revision(self):
+        for before, after in (("68.9", "68.89999999999999"), ("1200", "1,200"), ("5", "5.0")):
+            self.assertIsNone(self.kind([month("M03", before)], [month("M03", after)]))
+        for before, after in (("68.9", "68.8"), ("68.9", "-"), ("68.9", None), ("0", "0.01")):
+            self.assertEqual("revision", self.kind([month("M03", before)], [month("M03", after)]))
+
     def test_footnote_change_is_a_label(self):
         self.assertEqual("label_change", self.kind(
             [month("M03", "5.1", "P")], [month("M03", "5.1")]))

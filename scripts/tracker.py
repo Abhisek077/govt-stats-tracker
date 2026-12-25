@@ -16,6 +16,7 @@ Error messages, empty replies and partial replies are never saved as data.
 import os
 import json
 import hashlib
+import math
 import datetime
 import time
 import urllib.request
@@ -253,12 +254,16 @@ def fetch_cdc(resource_id, params):
     )
 
 
-def fetch_cdc_table(resource_id, limit=50000):
-    """Every row of a CDC table, in a fixed order."""
+def fetch_cdc_table(resource_id, limit=50000, **query):
+    """Every matching row of a CDC table, in a fixed order."""
 
     d = fetch_encoded(
         f"https://data.cdc.gov/resource/{resource_id}.json",
-        {"$limit": str(limit), "$order": ":id"},
+        {
+            "$limit": str(limit),
+            "$order": ":id",
+            **{f"${k}": v for k, v in query.items()}
+        },
         timeout=120
     )
 
@@ -507,6 +512,24 @@ def as_text(value):
     return str(value)
 
 
+def same_value(before, after):
+    """True if two published values are the same number, however written."""
+
+    if as_text(before) == as_text(after):
+        return True
+
+    # Agencies resend 68.9 as 68.89999999999999, or 1200 as 1,200.
+    try:
+        return math.isclose(
+            float(str(before).replace(",", "")),
+            float(str(after).replace(",", "")),
+            rel_tol=1e-9,
+            abs_tol=1e-9
+        )
+    except ValueError:
+        return False
+
+
 def compare(series_id, old, new):
     """Compare two vintages record by record. None if nothing changed."""
 
@@ -525,6 +548,9 @@ def compare(series_id, old, new):
         for f in sorted(set(old[k]) | set(new[k])):
 
             before, after = old[k].get(f), new[k].get(f)
+
+            if f in values and same_value(before, after):
+                continue
 
             if as_text(before) == as_text(after):
                 continue
@@ -911,13 +937,18 @@ def run():
         "cdc_brfss",
         "BRFSS behavioral risk estimates",
         "CDC",
-        fetch_cdc(
+        # Results for all adults. The full table also splits them by age, sex,
+        # race, income and education: over a million rows since 2021.
+        fetch_cdc_table(
             "dttw-5yxu",
-            {
-                "$limit": "5000",
-                "$order": "year DESC",
-                "$where": "year>2020"
-            }
+            limit=100000,
+            where="year>2020 AND breakoutid='BO1'",
+            select=(
+                "year,locationabbr,topic,questionid,question,responseid,"
+                "response,breakoutid,break_out,data_value_type,data_value,"
+                "confidence_limit_low,confidence_limit_high,sample_size,"
+                "data_value_footnote"
+            )
         ),
         today
     ))
