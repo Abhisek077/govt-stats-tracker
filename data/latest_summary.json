@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "total": 35,
   "new": 0,
   "unchanged": 34,
@@ -244,7 +244,7 @@
       "series_id": "cdc_weekly_flu_pneumonia",
       "series_name": "Weekly flu/pneumonia/COVID deaths by state",
       "agency": "CDC",
-      "status": "new_data",
+      "status": "unchanged",
       "diff_count": 0,
       "is_new": false
     },
@@ -252,7 +252,7 @@
       "series_id": "cdc_brfss",
       "series_name": "BRFSS behavioral risk estimates",
       "agency": "CDC",
-      "status": "unchanged",
+      "status": "new_data",
       "diff_count": 0,
       "is_new": false
     },

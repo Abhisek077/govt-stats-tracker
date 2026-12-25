@@ -189,3 +189,4 @@ date,series_id,series_name,agency,kind,values_revised,records_added,records_gone
 2026-12-19,bls_laus_LASST360000000000003,State unemployment — LASST360000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
 2026-12-19,bls_laus_LASST480000000000003,State unemployment — LASST480000000000003,BLS,new_data,0,1,0,2,"1 new records, 0 no longer listed"
 2026-12-24,cdc_weekly_flu_pneumonia,Weekly flu/pneumonia/COVID deaths by state,CDC,new_data,0,22570,0,0,"22570 new records, 0 no longer listed"
+2026-12-25,cdc_brfss,BRFSS behavioral risk estimates,CDC,new_data,0,44818,4812,2070,"44818 new records, 4812 no longer listed"
