@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "total": 35,
   "new": 0,
-  "unchanged": 35,
+  "unchanged": 33,
   "updated": 0,
   "revised": 0,
-  "failed": 0,
+  "failed": 2,
   "revisions": [],
   "results": [
     {
@@ -212,9 +212,10 @@
       "series_id": "census_acs_income_2023",
       "series_name": "ACS median income \u2014 2023",
       "agency": "Census",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
-      "is_new": false
+      "is_new": false,
+      "reason": "The read operation timed out"
     },
     {
       "series_id": "census_saipe_2023",
@@ -228,9 +229,10 @@
       "series_id": "census_saipe_schdist_2023",
       "series_name": "SAIPE school district poverty estimates 2023",
       "agency": "Census",
-      "status": "unchanged",
+      "status": "fetch_failed",
       "diff_count": 0,
-      "is_new": false
+      "is_new": false,
+      "reason": "partial reply, no data for states 06, 48"
     },
     {
       "series_id": "cdc_overdose_provisional",
