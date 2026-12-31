@@ -1,57 +1,52 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "total": 35,
   "new": 0,
-  "unchanged": 30,
+  "unchanged": 35,
   "updated": 0,
   "revised": 0,
-  "failed": 5,
+  "failed": 0,
   "revisions": [],
   "results": [
     {
       "series_id": "bls_laus_LASST060000000000003",
       "series_name": "State unemployment \u2014 LASST060000000000003",
       "agency": "BLS",
-      "status": "fetch_failed",
+      "status": "unchanged",
       "diff_count": 0,
-      "is_new": false,
-      "reason": "BLS sent no data: Database is locked for Series LASST060000000000003 Database is locked for Series LASST120000000000003 Database is locked for Series LASST170000000000003 Database is locked for Series LASST360000000000003 Database is locked for Series LASST480000000000003"
+      "is_new": false
     },
     {
       "series_id": "bls_laus_LASST360000000000003",
       "series_name": "State unemployment \u2014 LASST360000000000003",
       "agency": "BLS",
-      "status": "fetch_failed",
+      "status": "unchanged",
       "diff_count": 0,
-      "is_new": false,
-      "reason": "BLS sent no data: Database is locked for Series LASST060000000000003 Database is locked for Series LASST120000000000003 Database is locked for Series LASST170000000000003 Database is locked for Series LASST360000000000003 Database is locked for Series LASST480000000000003"
+      "is_new": false
     },
     {
       "series_id": "bls_laus_LASST480000000000003",
       "series_name": "State unemployment \u2014 LASST480000000000003",
       "agency": "BLS",
-      "status": "fetch_failed",
+      "status": "unchanged",
       "diff_count": 0,
-      "is_new": false,
-      "reason": "BLS sent no data: Database is locked for Series LASST060000000000003 Database is locked for Series LASST120000000000003 Database is locked for Series LASST170000000000003 Database is locked for Series LASST360000000000003 Database is locked for Series LASST480000000000003"
+      "is_new": false
     },
     {
       "series_id": "bls_laus_LASST170000000000003",
       "series_name": "State unemployment \u2014 LASST170000000000003",
       "agency": "BLS",
-      "status": "fetch_failed",
+      "status": "unchanged",
       "diff_count": 0,
-      "is_new": false,
-      "reason": "BLS sent no data: Database is locked for Series LASST060000000000003 Database is locked for Series LASST120000000000003 Database is locked for Series LASST170000000000003 Database is locked for Series LASST360000000000003 Database is locked for Series LASST480000000000003"
+      "is_new": false
     },
     {
       "series_id": "bls_laus_LASST120000000000003",
       "series_name": "State unemployment \u2014 LASST120000000000003",
       "agency": "BLS",
-      "status": "fetch_failed",
+      "status": "unchanged",
       "diff_count": 0,
-      "is_new": false,
-      "reason": "BLS sent no data: Database is locked for Series LASST060000000000003 Database is locked for Series LASST120000000000003 Database is locked for Series LASST170000000000003 Database is locked for Series LASST360000000000003 Database is locked for Series LASST480000000000003"
+      "is_new": false
     },
     {
       "series_id": "bls_ces_SMS06000000000000001",
